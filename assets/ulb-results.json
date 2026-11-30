@@ -1,6 +1,406 @@
 {
- "updated": "30 Nov 2026, 6:05 PM IST (unofficial, media-sourced)",
+ "updated": "30 Nov 2026, 6:40 PM IST (unofficial, media-sourced)",
  "rows": [
+  {
+   "b": "Kavali",
+   "bt": "కావలి",
+   "w": 2,
+   "n": "Gundlapalli Apoorva",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Kavali",
+   "bt": "కావలి",
+   "w": 3,
+   "n": "Shaik Rafi Ahamed",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bhimavaram",
+   "bt": "భీమవరం",
+   "w": 50,
+   "n": "Divya Kamalasri Maddimsetti",
+   "nt": "",
+   "p": "JSP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bhimavaram",
+   "bt": "భీమవరం",
+   "w": 51,
+   "n": "Balsubrahmanyam Thota",
+   "nt": "",
+   "p": "JSP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Kavali",
+   "bt": "కావలి",
+   "w": 9,
+   "n": "Kandula Lakshmi Kavitha",
+   "nt": "",
+   "p": "JSP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Kavali",
+   "bt": "కావలి",
+   "w": 10,
+   "n": "Malesetty Vijaya Lakshmi",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Kavali",
+   "bt": "కావలి",
+   "w": 11,
+   "n": "Vallepu Kavitha",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Kavali",
+   "bt": "కావలి",
+   "w": 13,
+   "n": "Paladugu Padmasree",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Kavali",
+   "bt": "కావలి",
+   "w": 27,
+   "n": "Rathnam Kathi",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Kavali",
+   "bt": "కావలి",
+   "w": 28,
+   "n": "Vallepu Padamavathi",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Kavali",
+   "bt": "కావలి",
+   "w": 29,
+   "n": "Mogili Vijay Kumar",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Kavali",
+   "bt": "కావలి",
+   "w": 30,
+   "n": "Pulimi Venkata Mohan Krishna Reddy",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Kavali",
+   "bt": "కావలి",
+   "w": 32,
+   "n": "Sanam Hari",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Kavali",
+   "bt": "కావలి",
+   "w": 33,
+   "n": "Shaik Reshma",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Kavali",
+   "bt": "కావలి",
+   "w": 34,
+   "n": "Dasari Kavitha",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikalahasti",
+   "bt": "శ్రీకాళహస్తి",
+   "w": 35,
+   "n": "G Sivasankari",
+   "nt": "",
+   "p": "JSP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikalahasti",
+   "bt": "శ్రీకాళహస్తి",
+   "w": 36,
+   "n": "Venkatmuni Takkolam",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Kavali",
+   "bt": "కావలి",
+   "w": 35,
+   "n": "Eguri Pavithra",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Kavali",
+   "bt": "కావలి",
+   "w": 44,
+   "n": "Jayampu Remesh",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikalahasti",
+   "bt": "శ్రీకాళహస్తి",
+   "w": 41,
+   "n": "Murali Arani",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikalahasti",
+   "bt": "శ్రీకాళహస్తి",
+   "w": 38,
+   "n": "K Jayaprakash",
+   "nt": "",
+   "p": "JSP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Mangalagiri-Tadepalli",
+   "bt": "మంగళగిరి-తాడేపల్లి",
+   "w": 6,
+   "n": "Kathika Lakshmi Prasanna",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 23,
+   "n": "Koteshwaramma Namana",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikalahasti",
+   "bt": "శ్రీకాళహస్తి",
+   "w": 42,
+   "n": "C Suguna",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 24,
+   "n": "Kishor Kumar Chintha",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 25,
+   "n": "Manasa Masipogu",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 26,
+   "n": "Siva Parvati Maddasani",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 27,
+   "n": "Maheswari Naga Raja Lakshmi Manali",
+   "nt": "",
+   "p": "JSP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 29,
+   "n": "Kotra Revathi",
+   "nt": "",
+   "p": "IND",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 30,
+   "n": "Pallapothu Yamini",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 31,
+   "n": "Srinivasarao Puli",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 32,
+   "n": "Rajya Lakshmi Chapa",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 33,
+   "n": "Pavan Kumar Reddy Koki",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 34,
+   "n": "Samudralu Namburi",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 35,
+   "n": "Salomi Seelam Seelam",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 36,
+   "n": "Suneetha Ankala",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 37,
+   "n": "Jyothi Didhrai",
+   "nt": "",
+   "p": "JSP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 40,
+   "n": "Bajimun Shaik",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 41,
+   "n": "Ramesh Reddy Bhogi Reddy",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 44,
+   "n": "Adiseshu Katta",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
   {
    "b": "Bhimavaram",
    "bt": "భీమవరం",
