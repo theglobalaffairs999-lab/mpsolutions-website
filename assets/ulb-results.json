@@ -1,6 +1,406 @@
 {
- "updated": "30 Nov 2026, 5:00 PM IST (unofficial, media-sourced)",
+ "updated": "30 Nov 2026, 5:35 PM IST (unofficial, media-sourced)",
  "rows": [
+  {
+   "b": "Mangalagiri-Tadepalli",
+   "bt": "మంగళగిరి-తాడేపల్లి",
+   "w": 62,
+   "n": "Ambati Tirupathi Rao",
+   "nt": "",
+   "p": "JSP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikakulam",
+   "bt": "శ్రీకాకుళం",
+   "w": 54,
+   "n": "Reddi Suryanarayana",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikakulam",
+   "bt": "శ్రీకాకుళం",
+   "w": 55,
+   "n": "Reddy Sivannarayana",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikakulam",
+   "bt": "శ్రీకాకుళం",
+   "w": 56,
+   "n": "Prasadu Panku",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Mangalagiri-Tadepalli",
+   "bt": "మంగళగిరి-తాడేపల్లి",
+   "w": 9,
+   "n": "Garnepudi Ramadaevi",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Alluru",
+   "bt": "అల్లూరు",
+   "w": 20,
+   "n": "Madhu Katta",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bhimavaram",
+   "bt": "భీమవరం",
+   "w": 44,
+   "n": "Buddaraju Srinivasa Raju",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Alluru",
+   "bt": "అల్లూరు",
+   "w": 18,
+   "n": "Meda Ramanamma",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Alluru",
+   "bt": "అల్లూరు",
+   "w": 21,
+   "n": "Gundala Hemalatha",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Mangalagiri-Tadepalli",
+   "bt": "మంగళగిరి-తాడేపల్లి",
+   "w": 7,
+   "n": "Madhuri Tirumalasetty",
+   "nt": "",
+   "p": "JSP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Alluru",
+   "bt": "అల్లూరు",
+   "w": 23,
+   "n": "Eega Praveen",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bhimavaram",
+   "bt": "భీమవరం",
+   "w": 33,
+   "n": "Suryaprakasarao Vanapalli",
+   "nt": "",
+   "p": "JSP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikalahasti",
+   "bt": "శ్రీకాళహస్తి",
+   "w": 30,
+   "n": "Udaya Kumar Kanta",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bhimavaram",
+   "bt": "భీమవరం",
+   "w": 29,
+   "n": "Magapu Satyavani",
+   "nt": "",
+   "p": "JSP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Kakinada",
+   "bt": "కాకినాడ",
+   "w": 11,
+   "n": "Kondra Durga Prasad",
+   "nt": "",
+   "p": "JSP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Palakollu",
+   "bt": "పాలకొల్లు",
+   "w": 41,
+   "n": "Venkatatrimurthi Satyanarayana Donga",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Palakollu",
+   "bt": "పాలకొల్లు",
+   "w": 43,
+   "n": "Venkataramana Beera",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Palakollu",
+   "bt": "పాలకొల్లు",
+   "w": 44,
+   "n": "Ramarao Kilari",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bhimavaram",
+   "bt": "భీమవరం",
+   "w": 28,
+   "n": "Sivajyothi Vijjurothi",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 28,
+   "n": "Sateeshkumar Chejarla",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 38,
+   "n": "Veerendra Sai Yelavala",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "w": 39,
+   "n": "Seetharamaiah Nakkala",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikakulam",
+   "bt": "శ్రీకాకుళం",
+   "w": 2,
+   "n": "Tangi Appanna",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikakulam",
+   "bt": "శ్రీకాకుళం",
+   "w": 3,
+   "n": "Muddada Sumati",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikakulam",
+   "bt": "శ్రీకాకుళం",
+   "w": 4,
+   "n": "Muddada Dhanalakshmi",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Rajamahendravaram",
+   "bt": "రాజమహేంద్రవరం",
+   "w": 19,
+   "n": "Pitani Shiva Ramakrisha",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikakulam",
+   "bt": "శ్రీకాకుళం",
+   "w": 5,
+   "n": "Mamidi Surya Prakash Dora",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikakulam",
+   "bt": "శ్రీకాకుళం",
+   "w": 6,
+   "n": "Telugu Pravallika",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikakulam",
+   "bt": "శ్రీకాకుళం",
+   "w": 7,
+   "n": "Simma Vijayalakshmi",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikakulam",
+   "bt": "శ్రీకాకుళం",
+   "w": 8,
+   "n": "Tangi Bhavani",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikalahasti",
+   "bt": "శ్రీకాళహస్తి",
+   "w": 26,
+   "n": "Nagmalli Rajeshvari",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikakulam",
+   "bt": "శ్రీకాకుళం",
+   "w": 18,
+   "n": "Mentada Sadguru Rama Krishna Murthy",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikakulam",
+   "bt": "శ్రీకాకుళం",
+   "w": 19,
+   "n": "Siripuram Hariprasad",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikakulam",
+   "bt": "శ్రీకాకుళం",
+   "w": 43,
+   "n": "Ambati Ammajamma",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bhimavaram",
+   "bt": "భీమవరం",
+   "w": 27,
+   "n": "Golla Gani Sai Bhavani",
+   "nt": "",
+   "p": "JSP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bhimavaram",
+   "bt": "భీమవరం",
+   "w": 38,
+   "n": "Badampudi Siva",
+   "nt": "",
+   "p": "IND",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bhimavaram",
+   "bt": "భీమవరం",
+   "w": 49,
+   "n": "Dasari Suresh",
+   "nt": "",
+   "p": "JSP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Kakinada",
+   "bt": "కాకినాడ",
+   "w": 28,
+   "n": "Malla Gana Krishna Kishore Kumar",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Srikalahasti",
+   "bt": "శ్రీకాళహస్తి",
+   "w": 32,
+   "n": "Koneti Lakshmi",
+   "nt": "",
+   "p": "BJP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Bhimavaram",
+   "bt": "భీమవరం",
+   "w": 30,
+   "n": "Naga Varalakshmi Yarra",
+   "nt": "",
+   "p": "JSP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
   {
    "b": "Rajamahendravaram",
    "bt": "రాజమహేంద్రవరం",
