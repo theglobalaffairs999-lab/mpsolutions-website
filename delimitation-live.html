@@ -102,10 +102,11 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 <script>
 (function(){var $=function(i){return document.getElementById(i)};
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function ago(u){var m=/(\d{1,2}) (\w{3}) (\d{4}), (\d{1,2}):(\d{2}) (AM|PM)/.exec(u||"");if(!m)return"";var mo={Jan:0,Feb:1,Mar:2,Apr:3,May:4,Jun:5,Jul:6,Aug:7,Sep:8,Oct:9,Nov:10,Dec:11}[m[2]];var h=+m[4]%12+(m[6]=="PM"?12:0);var t=Date.UTC(+m[3],mo,+m[1],h,+m[5])-19800000;var d=Math.round((Date.now()-t)/60000);if(d<0)d=0;return d<1?" · just now":d<60?" · "+d+" min ago":""}
 function load(){fetch("/assets/delimitation-live.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){
 $("dl-key").innerHTML="<b>Key facts / ముఖ్యాంశాలు</b><ul style='margin:8px 0 0;padding-left:18px'>"+(j.key||[]).map(function(k){return "<li>"+esc(k.en)+"<br><span lang='te'>"+esc(k.te)+"</span></li>"}).join("")+"</ul>";
 $("dl-feed").innerHTML=(j.items||[]).map(function(i){return "<div style='border-left:3px solid #0B2147;padding:6px 0 6px 14px;margin:0 0 14px'><div style='font-size:.85rem;color:#5B667A'><b>"+esc(i.t)+"</b> &middot; "+esc(i.src)+"</div><div>"+esc(i.en)+"</div><div lang='te'>"+esc(i.te)+"</div></div>"}).join("");
-$("dl-upd").textContent="Updated "+(j.updated||"")}).catch(function(){})}
+$("dl-upd").textContent="Updated "+(j.updated||"")+ago(j.updated)}).catch(function(){})}
 load();setInterval(load,90000)})();
 </script>
 
