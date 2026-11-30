@@ -92,8 +92,7 @@
   {
    "d": "Anakapalli",
    "m": "Sarvasiddhi Rayavaram",
-   "p": 1,
-   "c": 0
+   "p": 2
   },
   {
    "d": "Anakapalli",
@@ -3104,17 +3103,17 @@
    "p": 2
   },
   {
-   "d": "Tirupati",
+   "d": "Sri Potti Sri Ramulu Nellore",
    "m": "Gudur",
    "p": 2
   },
   {
-   "d": "Tirupati",
+   "d": "Sri Potti Sri Ramulu Nellore",
    "m": "Chillakur",
    "p": 2
   },
   {
-   "d": "Tirupati",
+   "d": "Sri Potti Sri Ramulu Nellore",
    "m": "Kota",
    "p": 2
   },
@@ -3639,6 +3638,11 @@
    "d": "Sri Potti Sri Ramulu Nellore",
    "m": "Kondapuram",
    "p": 1
+  },
+  {
+   "d": "Sri Potti Sri Ramulu Nellore",
+   "m": "Varikuntapadu",
+   "p": 2
   }
  ]
 }
