@@ -1,5 +1,5 @@
 {
- "updated": "30 Nov 2026, 8:20 PM IST (unofficial, media-sourced)",
+ "updated": "30 Nov 2026, 8:35 PM IST (unofficial, media-sourced)",
  "rows": [
   {
    "b": "Kavali",
@@ -658,8 +658,8 @@
    "n": "Marukurthi Ravi Yadav",
    "nt": "మారుకుర్తి రవి యాదవ్",
    "p": "TDP",
-   "m": "Won (client-reported, MP Solutions)",
-   "src": "MP Solutions client; SEC declaration awaited"
+   "m": "Won (media-reported, unconfirmed; client-reported by MP Solutions)",
+   "src": "mycorporator.in live feed (8:21 PM) and MP Solutions client; SEC declaration awaited"
   },
   {
    "b": "Mangalagiri-Tadepalli",
@@ -3385,10 +3385,10 @@
    "b": "Rajamahendravaram",
    "bt": "రాజమహేంద్రవరం",
    "w": 71,
-   "n": "Guttula Koteshwari",
+   "n": "Guttula Sathyanarayana",
    "nt": "",
-   "p": "YSRCP",
-   "m": "Leading (unconfirmed)",
+   "p": "JSP",
+   "m": "Won (unconfirmed)",
    "src": "mycorporator.in live feed (media sources)"
   },
   {
@@ -4026,6 +4026,56 @@
    "bt": "రాజమహేంద్రవరం",
    "w": 2,
    "n": "Kadali Rukmini",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Kakinada",
+   "bt": "కాకినాడ",
+   "w": 12,
+   "n": "Mariyamma Vasupilli",
+   "nt": "",
+   "p": "YSRCP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Rajamahendravaram",
+   "bt": "రాజమహేంద్రవరం",
+   "w": 51,
+   "n": "Innamuri Pradeep",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Rajamahendravaram",
+   "bt": "రాజమహేంద్రవరం",
+   "w": 70,
+   "n": "Ajjarapu Syamaladevi",
+   "nt": "",
+   "p": "IND",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Rajamahendravaram",
+   "bt": "రాజమహేంద్రవరం",
+   "w": 61,
+   "n": "Nandivada Rupadevi",
+   "nt": "",
+   "p": "TDP",
+   "m": "Won (unconfirmed)",
+   "src": "mycorporator.in live feed (media sources)"
+  },
+  {
+   "b": "Rajamahendravaram",
+   "bt": "రాజమహేంద్రవరం",
+   "w": 67,
+   "n": "Tadi Mounika",
    "nt": "",
    "p": "TDP",
    "m": "Won (unconfirmed)",
