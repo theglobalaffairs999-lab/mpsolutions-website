@@ -93,5 +93,6 @@ function c(t){t=t.toLowerCase();var r=[];if(/panchayat|sarpanch|పంచాయ�
 cards.forEach(function(k){k._c=c(k.textContent);k._t=k.textContent.toLowerCase()});
 function run(){var s=(q.value||"").toLowerCase().trim(),n=0;cards.forEach(function(k){var ok=(cat==="all"||k._c.indexOf(cat)>-1)&&(!s||k._t.indexOf(s)>-1);k.hidden=!ok;if(ok)n++});none.hidden=n>0}
 q.addEventListener("input",run);document.querySelectorAll(".chip").forEach(function(b){b.addEventListener("click",function(){cat=b.dataset.c;document.querySelectorAll(".chip").forEach(function(x){x.classList.toggle("on",x===b)});run()})})})();</script>
+<script src="/assets/join-channel.js" defer></script>
 </body>
 </html>

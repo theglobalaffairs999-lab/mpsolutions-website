@@ -344,5 +344,6 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 <script>(()=>{const n=document.getElementById("nav"),b=document.getElementById("menu-btn");b.addEventListener("click",()=>{const o=n.classList.toggle("is-open");b.setAttribute("aria-expanded",o);b.textContent=o?"Close":"Menu"})})();</script>
 <script>(()=>{const bs=document.querySelectorAll(".lang-btn");function set(l){document.querySelectorAll(".lang-block").forEach(e=>{e.hidden=e.dataset.lang!==l});bs.forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));document.documentElement.lang=l==="te"?"te":"en-IN";try{localStorage.setItem("mp_lang",l)}catch(e){}}bs.forEach(b=>b.addEventListener("click",()=>{set(b.dataset.lang);window.scrollTo({top:0,behavior:"smooth"})}));let l=new URLSearchParams(location.search).get("lang");if(!l){try{l=localStorage.getItem("mp_lang")}catch(e){}}if(l==="te")set("te")})();</script>
 <script src="/assets/article.js" defer></script>
+<script src="/assets/join-channel.js" defer></script>
 </body>
 </html>
