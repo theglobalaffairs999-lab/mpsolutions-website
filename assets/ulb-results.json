@@ -1,5 +1,5 @@
 {
- "updated": "30 Nov 2026, 11:35 AM IST (unofficial)",
+ "updated": "30 Nov 2026, 1:50 PM IST (unofficial early trends)",
  "rows": [
   {
    "b": "Podili",
@@ -31,5 +31,44 @@
    "m": "70 votes",
    "src": "Way2News local reporter"
   }
- ]
+ ],
+ "trends": [
+  {
+   "b": "Kakinada",
+   "bt": "కాకినాడ",
+   "t": "2 divisions declared: 1 Jana Sena, 1 TDP. Jana Sena leading overall. Mayor seat: Jana Sena (alliance).",
+   "tt": "2 డివిజన్లు ప్రకటన: జనసేన 1, టీడీపీ 1. మొత్తం మీద జనసేన ఆధిక్యం. మేయర్ సీటు: జనసేన (కూటమి)."
+  },
+  {
+   "b": "Rajamahendravaram",
+   "bt": "రాజమహేంద్రవరం",
+   "t": "2 divisions declared, both TDP. Mayor seat: BJP (alliance).",
+   "tt": "2 డివిజన్లు ప్రకటన, రెండూ టీడీపీ. మేయర్ సీటు: బీజేపీ (కూటమి)."
+  },
+  {
+   "b": "Srikakulam",
+   "bt": "శ్రీకాకుళం",
+   "t": "YSRCP slight lead in first count and in postal ballots. Mayor seat: Jana Sena (alliance).",
+   "tt": "తొలి లెక్కింపులో, పోస్టల్ బ్యాలెట్లలో వైఎస్సార్సీపీకి స్వల్ప ఆధిక్యం. మేయర్ సీటు: జనసేన (కూటమి)."
+  },
+  {
+   "b": "Mangalagiri-Tadepalli",
+   "bt": "మంగళగిరి-తాడేపల్లి",
+   "t": "TDP leading.",
+   "tt": "టీడీపీ ఆధిక్యం."
+  },
+  {
+   "b": "Bapatla",
+   "bt": "బాపట్ల",
+   "t": "YSRCP leading (only municipality reported so far).",
+   "tt": "వైఎస్సార్సీపీ ఆధిక్యం (ఇప్పటివరకు ఏకైక మున్సిపాలిటీ)."
+  },
+  {
+   "b": "Tanuku / Ponnur",
+   "bt": "తణుకు / పొన్నూరు",
+   "t": "TDP leading in Tanuku; TDP winning wards in Ponnur.",
+   "tt": "తణుకులో టీడీపీ ఆధిక్యం; పొన్నూరులో వార్డుల్లో టీడీపీ గెలుపు."
+  }
+ ],
+ "trends_src": "OneIndia Telugu 12:53 PM, Sakshi live. Early trends, not official."
 }

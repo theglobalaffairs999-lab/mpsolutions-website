@@ -92,6 +92,7 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 <div style="font-weight:800;font-size:1.1rem;margin-bottom:8px">&#128269; Search by town, ward number or winner name / పట్టణం, వార్డు నంబర్ లేదా పేరు టైప్ చేయండి</div>
 <input id="q" type="search" placeholder="e.g. Podili, 14, Bhagyalakshmi, పొదిలి" aria-label="Search ward results" style="width:100%;box-sizing:border-box;padding:13px 14px;border-radius:8px;border:0;font-size:1rem">
 <div id="cnt" style="margin-top:8px;font-size:.9rem;opacity:.9"></div></div>
+<div id="trends" style="margin:0 0 18px"></div>
 <div style="overflow-x:auto"><table id="t" style="width:100%;border-collapse:collapse;font-size:.95rem"><thead><tr style="background:#F3F5F9;text-align:left"><th style="padding:10px">Town / పట్టణం</th><th style="padding:10px">Ward / వార్డు</th><th style="padding:10px">Winner / విజేత</th><th style="padding:10px">Party / పార్టీ</th><th style="padding:10px">Margin / మెజార్టీ</th></tr></thead><tbody id="tb"></tbody></table></div>
 <p class="note" id="upd"></p>
 <div class="card wa-alert" style="margin-top:22px;border-left:4px solid #F47920"><p style="margin:0"><strong>Get live result alerts on WhatsApp / WhatsApp లో లైవ్ అప్‌డేట్స్:</strong> <a href="https://whatsapp.com/channel/0029VbEKMe8I7BeBmS7iPc0I" target="_blank" rel="noopener">Join MP Solutions Election Desk channel</a></p></div>
@@ -104,7 +105,8 @@ function norm(s){return String(s||"").toLowerCase().replace(/\s+/g," ").trim()}
 function draw(){var q=norm($("q").value),L=rows.filter(function(r){return !q||q.split(" ").every(function(w){return norm([r.b,r.bt,r.w,r.n,r.nt,r.p].join(" ")).indexOf(w)>-1})});
 $("tb").innerHTML=L.map(function(r){return '<tr style="border-bottom:1px solid #DCE1EA"><td style="padding:10px">'+esc(r.b)+' / '+esc(r.bt)+'</td><td style="padding:10px">'+esc(r.w)+'</td><td style="padding:10px"><b>'+esc(r.n)+'</b><br><span lang="te">'+esc(r.nt)+'</span></td><td style="padding:10px">'+esc(r.p)+'</td><td style="padding:10px">'+esc(r.m)+'</td></tr>'}).join("")||'<tr><td colspan="5" style="padding:14px">No result yet for this search. Counting is on; check again soon. / ఇంకా ఫలితం రాలేదు.</td></tr>';
 $("cnt").textContent=L.length+" of "+rows.length+" results"}
-function load(){fetch("/assets/ulb-results.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){rows=j.rows||[];$("upd").textContent="Updated "+(j.updated||"")+" · "+rows.length+" ward results so far";draw()}).catch(function(){})}
+function trends(j){var T=j.trends||[];if(!T.length){$("trends").innerHTML="";return}$("trends").innerHTML='<div style="background:#FFF6EA;border-left:6px solid #F58220;border-radius:8px;padding:14px 16px"><b>Early trends (unofficial) / ప్రారంభ ట్రెండ్స్ (అనధికారికం)</b><ul style="margin:8px 0 0;padding-left:18px">'+T.map(function(r){return "<li><b>"+esc(r.b)+" / "+esc(r.bt)+":</b> "+esc(r.t)+"<br><span lang=\"te\">"+esc(r.tt)+"</span></li>"}).join("")+"</ul><div style=\"font-size:.85rem;margin-top:6px\">"+esc(j.trends_src||"")+"</div></div>"}
+function load(){fetch("/assets/ulb-results.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){rows=j.rows||[];trends(j);$("upd").textContent="Updated "+(j.updated||"")+" · "+rows.length+" ward results so far";draw()}).catch(function(){})}
 $("q").addEventListener("input",draw);load();setInterval(load,120000)})();
 </script>
 </div></main>
