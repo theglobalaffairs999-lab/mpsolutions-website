@@ -1,0 +1,19 @@
+{
+ "updated": "1 Dec 2026, 4:05 PM IST",
+ "status": "Voting under way / ఓటింగ్ జరుగుతోంది",
+ "ayes": null, "noes": null, "abstain": null, "result": "",
+ "target": "Two-thirds of members present and voting (about 358 if 536 vote) / హాజరై ఓటు వేసినవారిలో మూడింట రెండు వంతులు",
+ "april": "April 2026 (131st Amendment): 298 for, 230 against, failed",
+ "parties": [
+  {"p":"BJP-led NDA (BJP, TDP, JD(U), Shiv Sena, LJP(RV), JSP and allies)","s":"yes","n":"Government bills","src":"Government"},
+  {"p":"DMK","s":"yes","n":"Says support is a win for Tamil Nadu","src":"Outlook India"},
+  {"p":"NCP (Sharad Pawar)","s":"yes","n":"Supriya Sule: Centre accepted all our demands","src":"India TV"},
+  {"p":"YSRCP","s":"yes","n":"Backed the women's reservation amendment; Amit Shah thanked Jagan","src":"TV9 Telugu, Andhravilas"},
+  {"p":"Congress","s":"no","n":"Rahul and Priyanka Gandhi urged MPs to vote against","src":"Outlook, ETV Bharat"},
+  {"p":"Samajwadi Party","s":"no","n":"Ram Gopal Yadav: Opposition will win by 4-5 votes","src":"India TV"},
+  {"p":"JMM","s":"no","n":"Hemant Soren opposes, cites tribal and Dalit representation","src":"The Statesman"},
+  {"p":"TMC","s":"split","n":"Reported split; 8 of 28 MPs elected in 2024 remain with Mamata Banerjee","src":"The Federal, Deccan Herald"},
+  {"p":"Shiv Sena (UBT), RJD, Left, AAP, others","s":"unk","n":"Stand not confirmed in our sources","src":""},
+  {"p":"BJD, BRS","s":"na","n":"No Lok Sabha MPs; matters in Rajya Sabha (2-3 Dec)","src":""}
+ ]
+}
