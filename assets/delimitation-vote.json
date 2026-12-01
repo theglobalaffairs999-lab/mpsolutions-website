@@ -1,6 +1,6 @@
 {
- "updated": "1 Dec 2026, 5:52 PM IST",
- "status": "VOTING AT 6 PM. House adjourned; Lok Sabha reconvenes at 6 PM to vote (India TV, The Tribune). / సా. 6 గంటలకు ఓటింగ్.",
+ "updated": "1 Dec 2026, 6:07 PM IST",
+ "status": "VOTING UNDER WAY in the Lok Sabha (India TV). PM Modi in the House (The Tribune). / లోక్‌సభలో ఓటింగ్ జరుగుతోంది.",
  "ayes": null,
  "noes": null,
  "abstain": null,
@@ -67,6 +67,12 @@
    "s": "no",
    "n": "Indicated it may vote against",
    "src": "Scroll"
+  },
+  {
+   "p": "Independents: Engineer Rashid, Pappu Yadav, Vishal Patil",
+   "s": "no",
+   "n": "Will vote against, per India TV",
+   "src": "India TV"
   },
   {
    "p": "Shiv Sena (UBT), Left, AAP, others",
