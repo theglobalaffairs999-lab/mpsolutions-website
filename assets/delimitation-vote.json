@@ -1,6 +1,6 @@
 {
- "updated": "1 Dec 2026, 4:12 PM IST",
- "status": "Voting under way / ఓటింగ్ జరుగుతోంది",
+ "updated": "1 Dec 2026, 4:25 PM IST",
+ "status": "Debate in final stage; uproar as RJD MPs tore copies of the bill (India TV, 4:04 PM). Division awaited. / చివరి దశ చర్చ; ఓటింగ్ కోసం ఎదురుచూపు.",
  "ayes": null,
  "noes": null,
  "abstain": null,
@@ -57,7 +57,13 @@
    "src": "The Federal, Deccan Herald"
   },
   {
-   "p": "Shiv Sena (UBT), RJD, Left, AAP, others",
+   "p": "RJD",
+   "s": "no",
+   "n": "MPs Abhay Kushwaha and Surendra Prasad Yadav tore copies of the bill in the House",
+   "src": "India TV"
+  },
+  {
+   "p": "Shiv Sena (UBT), Left, AAP, others",
    "s": "unk",
    "n": "Stand not confirmed in our sources",
    "src": ""
