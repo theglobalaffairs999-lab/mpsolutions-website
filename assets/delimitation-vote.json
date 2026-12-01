@@ -1,11 +1,11 @@
 {
- "updated": "1 Dec 2026, 6:20 PM IST",
- "status": "VOTING UNDER WAY in the Lok Sabha (India TV). PM Modi in the House (The Tribune). / లోక్‌సభలో ఓటింగ్ జరుగుతోంది.",
- "ayes": null,
- "noes": null,
+ "updated": "1 Dec 2026, 6:23 PM IST",
+ "status": "Machine vote: 316 for, 148 against (India TV, 6:16 PM). 316 clears two-thirds of 464 voting (310 needed). Slip count under way; final figure may change slightly. / యంత్రం ఓటింగ్‌లో అనుకూలం 316, వ్యతిరేకం 148. స్లిప్‌ల లెక్కింపు జరుగుతోంది.",
+ "ayes": 316,
+ "noes": 148,
  "abstain": null,
- "result": "",
- "target": "Two-thirds of members present and voting: about 359 if all 538 sitting MPs vote. Government claims 371 (Deccan Herald via Dainik Jagran). / హాజరై ఓటు వేసినవారిలో మూడింట రెండు వంతులు (538 మంది వేస్తే సుమారు 359)",
+ "result": "PASSING ON MACHINE VOTE (final count awaited) / యంత్ర ఓటింగ్‌లో ఆమోదం దిశగా",
+ "target": "Two-thirds of members present and voting. With 464 voting, 310 needed; Bill got 316 on machine vote. / 464 మంది ఓటు వేస్తే 310 కావాలి; 316 వచ్చాయి.",
  "april": "April 2026 (131st Amendment): 298 for, 230 against, failed",
  "parties": [
   {
