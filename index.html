@@ -284,6 +284,25 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 }
 .wabar{padding:0 0 8px}.wabar .box{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#fff;border:1px solid #d9dee7;border-left:4px solid #F47920;border-radius:8px;padding:16px 18px}.wabar p{margin:0;color:#0F2346;min-width:0}.wabar a.btn-wa{background:#0F2346;color:#fff;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:6px;white-space:nowrap}
 @media(max-width:700px){.qgrid{grid-template-columns:1fr;gap:10px}}
+
+.intro{background:var(--navy);color:#fff;padding:clamp(26px,5vw,44px) 0 clamp(22px,4vw,32px)}
+.intro h1{color:#fff;font-weight:700;font-size:clamp(1.55rem,5.2vw,2.3rem);letter-spacing:-.01em;text-wrap:balance;max-width:24ch;margin:0}
+.intro__tag{color:var(--orange);font-weight:700;margin:8px 0 0}
+.intro__text{color:#CBD6EA;max-width:56ch;margin:10px 0 0}
+.intro__cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.chips{display:flex;gap:8px;overflow-x:auto;margin:20px -2px 0;padding:2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 14px;font-size:.92rem;font-weight:600}
+.chips a:hover{border-color:var(--orange);color:var(--orange)}
+.feed{background:#fff;padding:clamp(24px,4vw,40px) 0}
+.feed .wrap{max-width:760px}
+.feed h2{margin:0 0 6px}
+.feed-item{display:block;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.feed-meta{display:block;font-size:.82rem;font-weight:600;color:var(--orange-dark)}
+.feed-item b{display:block;font:700 1.18rem/1.3 var(--display);color:var(--navy);margin:5px 0 6px;text-wrap:balance}
+.feed-item:hover b{text-decoration:underline}
+.feed-desc{display:block;color:var(--slate);font-size:.95rem;line-height:1.5}
+.feed__all{margin:18px 0 0;font-weight:700}
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 </head>
@@ -309,68 +328,102 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 </header>
 
 <main>
-  <section class="hero">
-    <div class="wrap hero__grid">
-      <div>
-        <h1>Political consulting, surveys and campaign management</h1>
-        <p class="hero__tag">Janam to Janadesh</p>
-        <p class="hero__text">Big-campaign thinking, built for ward, mandal and municipal candidates in Andhra Pradesh and Telangana. Telugu-first, ward-level data, priced for local campaigns.</p>
-        <div class="hero__cta">
-          <a class="btn btn--solid" href="#contact">Talk to us</a>
-          <a class="btn btn--ghost" href="#services">See our services</a>
-          <a class="btn" style="background:#25D366;color:#073B1C;border-color:#25D366;font-weight:800" href="https://whatsapp.com/channel/0029VbEKMe8I7BeBmS7iPc0I" target="_blank" rel="noopener">Join Election Desk on WhatsApp</a>
-        </div>
-      </div>
-      <aside class="desk" aria-label="AP Panchayat Elections 2026 village results">
-        <div class="desk__head">
-          <p class="desk__title">AP Panchayat Elections 2026</p>
-          <span class="live"><i></i>Results</span>
-        </div>
-        <p class="desk__sub" id="pd-sub">Village sarpanch results from published media lists</p>
-                <ul class="desk__nums" id="pd-nums">
-          <li><b id="pd-n1">0</b><span>Phase 1</span></li>
-          <li><b id="pd-n2">0</b><span>Phase 2</span></li>
-          <li><b id="pd-n3">0</b><span>Phase 3</span></li>
-          <li><b id="pd-nt">0</b><span>Total</span></li>
-                  </ul>
-        <p class="desk__sub" id="pd-pt" style="margin:-6px 0 12px;font-size:.8rem">Gram panchayat polls have no party symbols. Villages not listed yet are marked pending; the official SEC list is the final word.</p>
-        <form action="/panchayat-results" method="get" role="search" style="display:flex;gap:8px;margin-bottom:10px">
-          <input name="q" type="search" placeholder="Search your village" aria-label="Search your village" style="flex:1;min-width:0;padding:10px;border:1px solid var(--line);border-radius:6px;font:inherit">
-          <button class="btn" type="submit" style="width:auto">Search</button>
-        </form>
-        <a class="btn btn--line" href="/articles/ap-panchayat-election-results-2026-sarpanch-winners-phase-wise.html">Phase-wise results tracker</a>
-      </aside>
-      <aside class="desk" hidden aria-label="AP Municipal Elections 2026 summary">
-        <div class="desk__head">
-          <p class="desk__title">AP Municipal Elections 2026</p>
-          <span class="live"><i></i>Election desk</span>
-        </div>
-        <p class="desk__sub" id="desk-sub">Loading the latest ward tally</p>
-        <div class="bar" id="desk-bar" role="img" aria-label="Share of wards by party"></div>
-        <ul class="desk__nums" id="desk-nums"></ul>
-        <a class="btn btn--line" href="#live-results">See all ULB results</a>
-      </aside>
-    </div>
-  </section>
-
-  <section class="quick" aria-label="Quick links">
+  <section class="intro">
     <div class="wrap">
-      <h2>Explore</h2>
-      <div class="qgrid">
-        <a class="qtile qfirst" href="/panchayat-results"><b>Village sarpanch result</b><span>Search by village, mandal or district</span></a>
-        <a class="qtile qfirst" href="/delimitation-live"><b>Delimitation Bill live</b><span>Sansad TV video + Telugu updates</span></a>
-        <a class="qtile qfirst" href="/ulb-results"><b>Ward results: 4 corporations</b><span>Live trends, search by ward or name</span></a>
-        <a class="qtile" href="/articles/ap-panchayat-election-results-2026-sarpanch-winners-phase-wise.html"><b>Election results</b><span>Phase-wise results tracker</span></a>
-        <a class="qtile" href="/articles/ap-deputy-mayor-vice-chairperson-posts-tdp-jana-sena-bjp-full-list-2026.html"><b>Deputy Mayor candidates</b><span>Full list, all parties</span></a>
-        <a class="qtile" href="/articles/"><b>Articles and analysis</b><span>Election data and explainers</span></a>
-        <a class="qtile" href="#services"><b>Our services</b><span>Strategy, surveys and campaigns</span></a>
-        <a class="qtile" href="/contact#enquiry"><b>Enquiry</b><span>Talk to our team</span></a>
+      <h1>Political consulting, surveys and campaign management</h1>
+      <p class="intro__tag">Janam to Janadesh</p>
+      <p class="intro__text">Big-campaign thinking, built for ward, mandal and municipal candidates in Andhra Pradesh and Telangana. Telugu-first, ward-level data, priced for local campaigns.</p>
+      <div class="intro__cta">
+        <a class="btn btn--solid" href="#contact">Talk to us</a>
+        <a class="btn btn--ghost" href="https://whatsapp.com/channel/0029VbEKMe8I7BeBmS7iPc0I" target="_blank" rel="noopener">WhatsApp channel</a>
       </div>
+      <nav class="chips" aria-label="Quick links">
+        <a href="/panchayat-results">Village sarpanch result</a>
+        <a href="/ulb-results">Ward results</a>
+        <a href="/delimitation-live">Delimitation</a>
+        <a href="/articles/ap-deputy-mayor-vice-chairperson-posts-tdp-jana-sena-bjp-full-list-2026.html">Deputy mayors</a>
+        <a href="/contact#enquiry">Enquiry</a>
+      </nav>
     </div>
   </section>
 
-    <section class="wabar" aria-label="WhatsApp alerts">
-    <div class="wrap"><div class="box"><p><strong>Get live result alerts on WhatsApp.</strong> Neutral, source-linked updates. Your phone number stays private.</p><a class="btn-wa" href="https://whatsapp.com/channel/0029VbEKMe8I7BeBmS7iPc0I" target="_blank" rel="noopener">Join WhatsApp channel</a></div></div>
+  <section class="feed" id="latest">
+    <div class="wrap">
+      <h2>Latest analysis</h2>
+<!--LATEST:START-->
+      <a class="feed-item" href="/articles/ap-panchayat-2026-final-tally-three-phases-nda-9146-of-13132-sarpanch-posts.html">
+        <span class="feed-meta"><time datetime="2026-12-07">7 Dec 2026</time> · Panchayat</span>
+        <b>AP Panchayat 2026 Final Tally: NDA 9,146 of 13,132 Sarpanch Posts</b>
+        <span class="feed-desc">Three-phase result of the 2026 AP gram panchayat polls: NDA 9,146 of 13,132 sarpanch posts, phase-wise TDP, Janasena, BJP and YSRCP-backed figures, and what the…</span>
+      </a>
+      <a class="feed-item" href="/articles/2027-poll-states-voter-rolls-sir-ssr-up-punjab-uttarakhand-goa-manipur.html">
+        <span class="feed-meta"><time datetime="2026-12-07">7 Dec 2026</time> · Voter rolls</span>
+        <b>2027 poll states: 2.28 crore fewer voters after SIR, 20.7 lakh added back in draft rolls</b>
+        <span class="feed-desc">Voter rolls in UP, Punjab, Uttarakhand, Goa and Manipur before and after the SIR, the November SSR drafts, electors per seat and key dates before the 2027 Assembly polls.</span>
+      </a>
+      <a class="feed-item" href="/articles/ap-assembly-7-december-ratify-132nd-amendment-14-of-28-states-schedule-2026.html">
+        <span class="feed-meta"><time datetime="2026-12-06">6 Dec 2026</time> · Delimitation</span>
+        <b>AP Assembly meets on 7 December to ratify the 132nd Amendment: 14 of 28 states needed, 14 sittings lined up</b>
+        <span class="feed-desc">AP Assembly and Council meet on 7 Dec to ratify the delimitation and women&#x27;s quota amendment. 14 of 28 states needed: state-wise sitting dates, AP party strength, GST…</span>
+      </a>
+      <a class="feed-item" href="/articles/rayalaseema-delimitation-2026-69-assembly-seats-24-new-district-wise-list.html">
+        <span class="feed-meta"><time datetime="2026-12-04">4 Dec 2026</time> · Delimitation</span>
+        <b>Rayalaseema delimitation 2026: 69 assembly seats, 24 new, district-wise list (Chittoor, Kadapa, Kurnool, Anantapur)</b>
+        <span class="feed-desc">Rayalaseema&#x27;s projected 69 assembly seats after delimitation, 24 of them new: full Chittoor, Kadapa, Kurnool and Anantapur lists with reservations. Unofficial projection.</span>
+      </a>
+      <a class="feed-item" href="/articles/delimitation-bill-rajya-sabha-passes-177-65-parliament-clears-ap-telangana-what-next.html">
+        <span class="feed-meta"><time datetime="2026-12-03">3 Dec 2026</time> · Delimitation</span>
+        <b>Parliament passes Delimitation Bill: Rajya Sabha 177-65. What it means for AP and Telangana</b>
+        <span class="feed-desc">Rajya Sabha passed the delimitation package on 3 Dec 2026, 177 for and 65 against, after the Lok Sabha vote of 363-166. State ratification, the Delimitation…</span>
+      </a>
+      <a class="feed-item" href="/articles/ap-panchayat-phase-3-turnout-81-44-percent-district-wise-three-phases-vs-2021.html">
+        <span class="feed-meta"><time datetime="2026-12-03">3 Dec 2026</time> · Panchayat</span>
+        <b>AP panchayat Phase 3 turnout 81.44%: highest of three phases and above 2021, all 25 districts</b>
+        <span class="feed-desc">Phase 3 of the AP gram panchayat polls on 2 Dec 2026 recorded 81.44% turnout (SEC), the highest of the three phases and 0.73 points above Phase 3 of 2021, in a poll…</span>
+      </a>
+      <a class="feed-item" href="/articles/ap-panchayat-phase-3-polling-2-december-2026-voters-sensitive-booths-turnout.html">
+        <span class="feed-meta"><time datetime="2026-12-02">2 Dec 2026</time> · Panchayat</span>
+        <b>AP panchayat Phase 3 polling: 61.21% by 11 am; 74.50 lakh voters, 1,537 hypersensitive centres</b>
+        <span class="feed-desc">Phase 3 of the AP gram panchayat polls, 2 Dec 2026: turnout 26.55% by 9 am and 61.21% by 11 am (provisional), district-wise 9 am table; 3,361 panchayats, 74,50,453…</span>
+      </a>
+      <a class="feed-item" href="/articles/fact-check-delimitation-south-india-195-mps-north-631-majority-414.html">
+        <span class="feed-meta"><time datetime="2026-12-01">1 Dec 2026</time> · Delimitation</span>
+        <b>Fact Check: South 195 MPs, North 631 After Delimitation? What’s True</b>
+        <span class="feed-desc">Viral post: South 195 MPs, North 631, majority 414. The South total is right, &#x27;North&#x27; is mislabelled, and the South’s share stays about 24%. See the numbers.</span>
+      </a>
+      <a class="feed-item" href="/articles/delimitation-faq-will-my-constituency-change-ap-telangana-12-questions.html">
+        <span class="feed-meta"><time datetime="2026-12-01">1 Dec 2026</time> · Delimitation</span>
+        <b>Will my constituency change? Delimitation 2026 FAQ: 12 questions answered</b>
+        <span class="feed-desc">Delimitation FAQ after the Lok Sabha vote: will my constituency change, is there a list, AP and Telangana seat estimates, women&#x27;s and SC/ST seats, objections, 2029…</span>
+      </a>
+      <a class="feed-item" href="/articles/delimitation-2026-up-bihar-maharashtra-biggest-seat-gains-state-share.html">
+        <span class="feed-meta"><time datetime="2026-12-01">1 Dec 2026</time> · Delimitation</span>
+        <b>UP, Maharashtra, Bihar get the most new seats. So why don&#x27;t they gain share?</b>
+        <span class="feed-desc">After the Lok Sabha vote, UP rises from 80 to about 120 MPs, Maharashtra 48 to 72, Bihar 40 to 60 (unofficial). Top-10 state table, north vs south numbers, and why…</span>
+      </a>
+      <a class="feed-item" href="/articles/delimitation-2051-freeze-explained-1971-census-ap-telangana-seat-share.html">
+        <span class="feed-meta"><time datetime="2026-12-01">1 Dec 2026</time> · Delimitation</span>
+        <b>The 2051 freeze explained: why the Delimitation Bill keeps 1971 seat shares, and what happens after</b>
+        <span class="feed-desc">The 132nd Amendment extends the inter-state Lok Sabha seat freeze to 2051 on 1971 census shares, with a uniform 50% rise. History since 1976, what it means for AP and…</span>
+      </a>
+      <a class="feed-item" href="/articles/delimitation-commission-2026-who-sits-on-it-process-timeline-2029.html">
+        <span class="feed-meta"><time datetime="2026-12-01">1 Dec 2026</time> · Delimitation</span>
+        <b>Delimitation Commission 2026: who sits on it, how it will redraw seats, and can it finish by 2029?</b>
+        <span class="feed-desc">The new three-member Delimitation Commission: Supreme Court judge chair, CEC nominee, State Election Commissioner, 10 associate MPs and MLAs per state, 2011 census,…</span>
+      </a>
+      <a class="feed-item" href="/articles/delimitation-bill-lok-sabha-result-363-166-what-it-means-ap-telangana.html">
+        <span class="feed-meta"><time datetime="2026-12-01">1 Dec 2026</time> · Delimitation</span>
+        <b>Delimitation Bill: Lok Sabha passes it 363-166. What it means for AP and Telangana</b>
+        <span class="feed-desc">Lok Sabha passed the Constitution (132nd Amendment) and Delimitation (Second) Bills 363-166 on 1 Dec 2026. Two-thirds math, April comparison, AP and Telangana seat…</span>
+      </a>
+      <a class="feed-item" href="/articles/womens-reservation-delimitation-2026-one-third-seats-rotation-ap-telangana.html">
+        <span class="feed-meta"><time datetime="2026-12-01">1 Dec 2026</time> · Delimitation</span>
+        <b>Women&#x27;s reservation after delimitation: how one-third of seats will be chosen, and the rotation question</b>
+        <span class="feed-desc">How the one-third women&#x27;s quota will work after delimitation: who picks reserved seats, AP and Telangana estimates (about 88 and 60 Assembly seats), the 2041 sunset…</span>
+      </a>
+      <!--LATEST:END-->
+      <p class="feed__all"><a href="/articles/">All articles →</a></p>
+    </div>
   </section>
 
   <section class="band" id="client-wins">
@@ -418,198 +471,6 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
         <li><b>28</b><span>District result trackers</span></li>
         <li><b>2</b><span>Languages: Telugu and English</span></li>
       </ul>
-    </div>
-  </section>
-
-  <section class="band band--mist" id="latest">
-    <div class="wrap">
-      <h2>Latest analysis</h2>
-      <a class="latest-card" href="/articles/2027-poll-states-voter-rolls-sir-ssr-up-punjab-uttarakhand-goa-manipur.html">
-        <span class="latest-tag">Data · 2027 voter rolls</span>
-        <b>2027 poll states: 2.28 crore fewer voters after SIR, 20.7 lakh added back in draft rolls</b>
-        <span>UP, Punjab, Uttarakhand, Goa and Manipur: electors before and after the SIR, the November draft rolls, electors per seat and the dates before the 4 January final rolls.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-assembly-7-december-ratify-132nd-amendment-14-of-28-states-schedule-2026.html">
-        <span class="latest-tag">Data · State ratification</span>
-        <b>AP Assembly meets on 7 December to ratify the 132nd Amendment: 14 of 28 states needed</b>
-        <span>What the House votes on, party strength (NDA 164 of 175), every state sitting reported so far, and how fast ratification moved for GST in 2016.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-panchayat-phase-3-turnout-81-44-percent-district-wise-three-phases-vs-2021.html">
-        <span class="latest-tag">Data · Phase 3 turnout</span>
-        <b>AP panchayat Phase 3 turnout 81.44%: highest of three phases and above 2021, all 25 districts</b>
-        <span>SEC final 81.44%: Visakhapatnam highest at 86.69%, Alluri lowest at 74.62%. Every district, the three phases side by side, 2021 compared and party claims labelled unofficial.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-panchayat-phase-3-polling-2-december-2026-voters-sensitive-booths-turnout.html">
-        <span class="latest-tag">Data · Phase 3 polling</span>
-        <b>AP panchayat Phase 3 polling: 61.21% by 11 am; 74.50 lakh voters, 1,537 hypersensitive centres</b>
-        <span>Final phase on 2 December: voters by gender, police deployment, turnout through the day, and all three phases compared with 2021.</span>
-      </a>
-      <a class="latest-card" href="/panchayat-results">
-        <span class="latest-tag">Live · Phase 3 results</span>
-        <b>Live: Phase 3 results. Search your village sarpanch result</b>
-        <span>Counting from 2 pm on 2 December in 3,361 villages. Village-wise sarpanch results as local media report them, marked unofficial until the SEC confirms. Search by village or mandal name.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-panchayat-phase-3-unanimous-sarpanch-932-candidates-in-fray-2026.html">
-        <span class="latest-tag">Data · Phase 3</span>
-        <b>AP panchayat Phase 3: 932 sarpanch posts unanimous, 9,336 candidates in 3,307 contests</b>
-        <span>SEC final list before the 2 December poll: 22.0% of posts unanimous, 2,863 across all three phases, and how it compares with 2021.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-panchayat-phase-2-turnout-80-10-percent-district-wise-vs-phase-1-2021-analysis.html">
-        <span class="latest-tag">Data · Phase 2 turnout</span>
-        <b>AP panchayat Phase 2 turnout 80.10%: up 2.45 points on Phase 1, district-wise and vs 2021</b>
-        <span>SEC final 80.10%: NTR highest at 86.11%, Polavaram lowest at 71.92%. Hour-by-hour pace against 2021, unanimous share and district figures.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-panchayat-phase-2-counting-day-29-november-2026-3880-villages-what-to-watch.html">
-        <span class="latest-tag">Explainer · Phase 2 counting</span>
-        <b>AP panchayat Phase 2 counting from 2 pm: 3,880 villages, 83.52 lakh voters and five numbers to watch</b>
-        <span>33,406 contests, a 23.5% unanimous share and hour-by-hour turnout benchmarks from Phase 1 and 2021 for reading tonight's results.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-panchayat-phase-2-polling-29-november-2026-how-to-read-party-claims.html">
-        <span class="latest-tag">Explainer · Phase 2 polling</span>
-        <b>AP panchayat Phase 2 on 29 November: 3,803 sarpanch contests, and how to read the party claims that follow</b>
-        <span>Panchayat polls are non-party. Phase 1 counts put the same result at 57% to 70%, and in 2021 rival claims added up to 109%. Phase 2 data and six questions to ask.</span>
-      </a>
-      <a class="latest-card" href="/articles/delimitation-50-percent-lok-sabha-seats-cabinet-freeze-2051-andhra-pradesh-analysis-2026.html">
-        <span class="latest-tag">Analysis · Delimitation</span>
-        <b>Cabinet clears a uniform 50% rise in Lok Sabha seats and a freeze till 2051</b>
-        <span>Seat-by-seat maths (543 to about 816), the women's quota link and what it means for Andhra Pradesh and the South.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-panchayat-phase-1-turnout-77-65-percent-district-wise-vs-2021-analysis.html">
-        <span class="latest-tag">Data · Phase 1 turnout</span>
-        <b>AP panchayat Phase 1 turnout: 77.65%, 4.13 points below 2021 in a poll three hours shorter</b>
-        <span>Chittoor highest at 83.37%, Alluri Sitharama Raju lowest at 58.85%. District-wise turnout and an hour-by-hour comparison with 2021.</span>
-      </a>
-      <a class="latest-card" href="/panchayat-results">
-        <span class="latest-tag">Live · Phase 1 · 26 Nov</span>
-        <b>Live: Phase 1 results. Search your village sarpanch result</b>
-        <span>Counting from 2 pm. Village results are added as local media report them, marked unofficial until the SEC confirms.</span>
-      </a>
-      <a class="latest-card" href="/panchayat-results">
-        <span class="latest-tag">Live from 26 Nov · Search</span>
-        <b>Search your village sarpanch result</b>
-        <span>Type your village, mandal or district. Filled in on counting days 26 Nov, 29 Nov and 2 Dec from local media reports, marked unofficial until the SEC confirms.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-panchayat-phase-2-unanimous-sarpanch-1171-candidates-in-fray-2026.html">
-        <span class="latest-tag">Data · Phase 2</span>
-        <b>AP panchayat Phase 2: 1,171 sarpanch posts unanimous, 10,292 in fray for 3,803</b>
-        <span>23.5% of Phase 2 villages decided unopposed, up from 19.2% in Phase 1 and 16.2% in 2021. District-wise data ahead of 29 November polling.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-26-november-polls-phase-1-panchayat-23-urban-bodies-security-counting-2026.html">
-        <span class="latest-tag">Data · Polling day</span>
-        <b>AP votes on 26 November: 3,191 sarpanch posts, 23 towns and 46,080 police on duty</b>
-        <span>Phase 1 panchayat polls and 23 urban bodies vote on the same day. Final candidate numbers, district snapshots, sensitive booths and how counting works.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-panchayat-phase-3-nominations-2026-sarpanch-ward-data.html">
-        <span class="latest-tag">Data · Phase 3</span>
-        <b>AP panchayat Phase 3: 76,925 nominations in two days for 4,244 villages</b>
-        <span>16,505 sarpanch and 60,420 ward nominations by day two. Day-wise and district data, and how Phase 3 compares with Phases 1 and 2.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-panchayat-phase-1-unanimous-sarpanch-758-candidates-in-fray-2026.html">
-        <span class="latest-tag">Data · Phase 1</span>
-        <b>AP panchayat Phase 1: 758 sarpanch posts unanimous, 9,052 in fray for 3,191</b>
-        <span>19.2% of Phase 1 villages decided unopposed, up from 16.2% in 2021. Ward data, district figures and Phase 2 nominations.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-deputy-mayor-vice-chairperson-posts-tdp-jana-sena-bjp-full-list-2026.html">
-        <span class="latest-tag">News · Urban bodies</span>
-        <b>AP deputy mayor and vice-chairperson posts: TDP 7 + 59, Jana Sena 17, BJP 2 + 7, full list</b>
-        <span>Municipality and district wise lists from TDP, Jana Sena and BJP, with Jana Sena candidate names.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-panchayat-phase-2-29-november-2026-27-districts-mandals-list-timings.html">
-        <span class="latest-tag">Explainer · Phase 2</span>
-        <b>AP panchayat Phase 2 on 29 November: 27 districts, mandal-wise list and timings</b>
-        <span>Sunday polling in 27 districts. 7 am to 1 pm, counting from 2 pm, re-poll 30 November. Full mandal list.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-panchayat-phase-3-2-december-2026-25-districts-mandals-list-timings.html">
-        <span class="latest-tag">Explainer · Phase 3</span>
-        <b>AP panchayat Phase 3 on 2 December: 25 districts, mandal-wise list and timings</b>
-        <span>The last phase votes on Wednesday. 7 am to 1 pm, counting from 2 pm, re-poll 3 December. Full mandal list.</span>
-      </a>
-      <a class="latest-card" href="/articles/how-to-check-village-sarpanch-result-ap-panchayat-election-2026.html">
-        <span class="latest-tag">How-to</span>
-        <b>How to check your village sarpanch result: AP panchayat election 2026</b>
-        <span>Search by village, mandal or district, and how to tell unofficial results from SEC-confirmed ones.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-panchayat-phase-1-26-november-2026-26-districts-201-mandals-timings-results.html">
-        <span class="latest-tag">Explainer · Phase 1</span>
-        <b>AP panchayat Phase 1 on 26 November: 26 districts, 201 mandals, timings and when results come</b>
-        <span>Villages in 201 mandals vote on Thursday. Polling 7 am to 1 pm, counting from 2 pm, results the same day, plus the full list of 26 districts.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-panchayat-reservation-2026-women-sc-st-bc-sarpanch-seats-data.html">
-        <span class="latest-tag">Data · Reservation</span>
-        <b>AP panchayat reservation 2026: 6,445 sarpanch seats for women, 6,751 for SC, ST and BC</b>
-        <span>ST 1,180, SC 2,466, BC 3,105 sarpanch posts, women's share, and why the BC share runs from 20% to 37% by district.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-zilla-parishad-chairperson-candidates-2026-27-districts-full-list.html">
-        <span class="latest-tag">Data · ZP polls</span>
-        <b>AP Zilla Parishad chairperson candidates 2026: full list of 27 districts</b>
-        <span>Chairperson and vice-chairperson nominees of TDP, Jana Sena and BJP in all 27 districts, with the party-wise split of 54 posts.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-panchayat-phase-1-nominations-2026-district-wise-data.html">
-        <span class="latest-tag">Data · Phase 1 nominations</span>
-        <b>AP panchayat Phase 1: 1,18,114 nominations for 43,779 posts</b>
-        <span>6.6 sarpanch nominations per village, district data, phase-wise seats and the 2021 benchmark.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-ekagreevam-unanimous-panchayats-2026-incentives-15-25-50-lakh-data.html">
-        <span class="latest-tag">Data · Unanimous polls</span>
-        <b>AP unanimous panchayats 2026: up to Rs 50 lakh for unopposed sarpanch</b>
-        <span>What unopposed villages get, the 2021 benchmark of 16.77% and a labelled estimate for 2026.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-mpp-zp-chairperson-elections-19-20-november-2026-how-they-work.html">
-        <span class="latest-tag">Explainer · 19-20 Nov</span>
-        <b>AP MPP and ZP chairperson elections: how they work</b>
-        <span>Indirect polls in 659 mandal and 28 zilla parishads on 19 and 20 November, with co-option and whip rules.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-panchayat-election-results-2026-sarpanch-winners-phase-wise.html">
-        <span class="latest-tag">Results tracker · from 26 Nov</span>
-        <b>AP panchayat election results 2026</b>
-        <span>Phase-wise sarpanch results, updated from official figures on 26 Nov, 29 Nov and 2 Dec.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-panchayat-elections-2026-by-the-numbers-voters-seats-polling-stations.html">
-        <span class="latest-tag">Data · 18 Nov 2026</span>
-        <b>AP panchayat elections 2026 by the numbers</b>
-        <span>2.61 crore voters, 13,167 sarpanch seats, 1,34,847 polling stations, women and BC reservation, spending limits.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-panchayat-election-2026-polling-day-guide-how-to-vote.html">
-        <span class="latest-tag">Explainer · 18 Nov 2026</span>
-        <b>AP panchayat election 2026 polling day guide: dates, timings and how to vote</b>
-        <span>Phase dates, 7 am to 1 pm timings, what to carry, the pink and white ballots and same-day results.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-sarpanch-election-symbols-2026-list-allotment.html">
-        <span class="latest-tag">Explainer · 17 Nov 2026</span>
-        <b>AP sarpanch election symbols 2026: full list and how they are allotted</b>
-        <span>All 25 sarpanch and 20 ward member symbols, the alphabetical-order rule and when candidates get them.</span>
-      </a>
-      <a class="latest-card" href="/articles/up-election-2027-yogi-vs-akhilesh-80-vs-20-analysis.html">
-        <span class="latest-tag">Election analysis · 14 Nov 2026</span>
-        <b>UP Election 2027: Yogi vs Akhilesh and the "80 vs 20" battle</b>
-        <span>2022 and 2024 results, the latest 267 vs 132 survey and the BSP swing vote.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-sarpanch-nomination-2026-documents-eligibility-deposit.html">
-        <span class="latest-tag">Explainer · 14 Nov 2026</span>
-        <b>AP sarpanch nomination 2026: documents, eligibility and process</b>
-        <span>Form-III, documents checklist, ₹3,000 deposit, phase dates and step-by-step filing guide.</span>
-      </a>
-      <a class="latest-card" href="/articles/vijayasai-reddy-new-party-prp-parivartan-rajniti-party.html">
-        <span class="latest-tag">Political analysis · 14 Nov 2026</span>
-        <b>Vijayasai Reddy's new party PRP: whose votes will it split?</b>
-        <span>Launch, flag, agenda and a vote-split analysis of the Parivartan Rajniti Party.</span>
-      </a>
-      <a class="latest-card" href="/articles/ap-municipal-elections-2026-results.html">
-        <span class="latest-tag">Election results · 13 Nov 2026</span>
-        <b>AP Municipal Elections 2026: TDP wins two-thirds of all wards</b>
-        <span>Party-wise results for all 100 urban local bodies, the 13 corporation mayors, and what the verdict shows.</span>
-      </a>
-      <a class="latest-card" href="/articles/markapuram-assembly-constituency-election-results.html">
-        <span class="latest-tag">Constituency profile · 13 Nov 2026</span>
-        <b>Markapuram constituency: every result, 1989–2024</b>
-        <span>Winners, margins and the three families who have shaped Assembly Constituency No. 111.</span>
-      </a>
-      <a class="latest-card" href="/articles/andhra-pradesh-assembly-election-history-1983-2024.html">
-        <span class="latest-tag">Explainer · 13 Nov 2026</span>
-        <b>Andhra Pradesh election history, 1983–2024</b>
-        <span>Every Assembly verdict and Chief Minister from NTR's 1983 wave to the NDA's 164 seats in 2024.</span>
-      </a>
-      <p style="margin-top:14px"><a href="/articles/">All articles →</a></p>
     </div>
   </section>
 
@@ -712,27 +573,6 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
         <button type="button"><img src="field-2024-5.jpg" alt="At the Mandal Parishad primary school, Bodapadu, Markapuram mandal, Prakasam district" loading="lazy" width="900" height="1080"></button>
         <button type="button"><img src="field-2024-6.jpg" alt="Exit poll fieldwork in Markapuram on polling day 2024" loading="lazy" width="900" height="1080"></button>
       </div>
-    </div>
-  </section>
-
-  <section class="band" id="panchayat-live">
-    <div class="wrap">
-      <div class="results-head">
-        <div>
-          <h2>AP Panchayat Elections 2026: village results</h2>
-          <p class="lede">Search your village sarpanch result on counting days. Unofficial until confirmed by the SEC.</p>
-        </div>
-      </div>
-      <form action="/panchayat-results" method="get" class="filter-bar" role="search" style="margin:12px 0">
-        <input name="q" type="search" placeholder="Village or mandal, e.g. Podili" aria-label="Search your village" style="flex:1;min-width:0">
-        <button class="btn" type="submit">Search</button>
-      </form>
-      <div class="summary">
-        <div><span>Phase 1</span><strong>26 Nov</strong></div>
-        <div><span>Phase 2</span><strong>29 Nov</strong></div>
-        <div><span>Phase 3</span><strong>2 Dec</strong></div>
-      </div>
-      <p>Polling 7 am to 1 pm, counting from 2 pm the same day. <a href="/articles/ap-panchayat-election-results-2026-sarpanch-winners-phase-wise.html">Phase-wise results tracker</a> · <a href="/articles/how-to-check-village-sarpanch-result-ap-panchayat-election-2026.html">How to check your result</a></p>
     </div>
   </section>
 
@@ -904,6 +744,7 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
   }
 
   function renderDesk(totals, wardTotal, declaredTotal, count) {
+    if (!$("desk-bar")) return;
     const bar = $("desk-bar"), nums = $("desk-nums"); bar.replaceChildren(); nums.replaceChildren();
     const sum = barOrder.reduce((n, k) => n + totals[k], 0);
     if (!sum) { $("desk-sub").textContent = "Results will appear here once figures are entered."; return; }
@@ -1012,7 +853,6 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
       status.textContent = "Could not load results: " + msg + (allRecords.length ? " Showing the figures loaded earlier." : "");
       if (!allRecords.length) {
         renderClosure(false, msg);
-        $("desk-sub").textContent = "Results could not be loaded right now.";
         const body = $("mp-results-body"); body.replaceChildren();
         const tr = document.createElement("tr"), td = document.createElement("td");
         td.colSpan = 12; td.className = "mp-empty"; td.textContent = "Results are unavailable right now. No figures are shown until the connection works.";
@@ -1067,17 +907,6 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 })();
 </script>
 <script>
-(function(){var C={TDP:"#C9A227",JSP:"#9B2447",BJP:"#F58220",YSRCP:"#2F6DB5",Others:"#3A9A5B"};
-function g(i){return document.getElementById(i)}
-var last="";
-function load(){fetch("/assets/panchayat-results.json",{cache:"no-cache"}).then(function(r){return r.text()}).then(function(t){
-if(t===last)return;last=t;var d=JSON.parse(t);
-var R=d.rows||[];if(!R.length)return;var c={1:0,2:0,3:0},pt={},np=0;
-R.forEach(function(r){if(c[r.p]!=null)c[r.p]++;if(r.pt){np++;var k=C[r.pt]?r.pt:"Others";pt[k]=(pt[k]||0)+1}});
-g("pd-n1").textContent=c[1];g("pd-n2").textContent=c[2];g("pd-n3").textContent=c[3];g("pd-nt").textContent=R.length;
-g("pd-sub").textContent=R.length+" village results in"+(d.updated?" · updated "+d.updated:"")+" · unofficial until SEC confirms";
-}).catch(function(){})}
-setTimeout(load,1200);setInterval(function(){if(!document.hidden)load()},90000)})();
 </script>
 <script src="/assets/join-channel.js" defer></script>
 </body>
