@@ -288,7 +288,6 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 <link rel="manifest" href="/manifest.webmanifest">
 </head>
 <body>
-<div id="live-bar" style="background:#C8102E;color:#fff;text-align:center;padding:9px 12px;font:600 .95rem/1.35 'Public Sans',Arial,sans-serif"><a href="/delimitation-live#vote-board" style="color:#fff;text-decoration:none">&#9989; <b>PARLIAMENT PASSES:</b> Rajya Sabha 177-65 after Lok Sabha 363-166 | రాజ్యసభ ఆమోదం 177-65 &rarr; <u>Full board</u></a> &nbsp;|&nbsp; <a href="/delimitation-state-wise-seats" style="color:#FFE08A">Your state's new seats</a></div>
 <header class="top">
   <div class="wrap top__in">
     <a class="brand" href="#home">
@@ -308,18 +307,8 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
     </nav>
   </div>
 </header>
-<div class="livebar" style="background:#B91C1C;color:#fff;text-align:center;padding:10px 14px;font:600 .95rem/1.4 Arial,sans-serif"><span style="background:#fff;color:#B91C1C;border-radius:4px;padding:2px 8px;margin-right:8px;font-weight:700">LIVE</span><a href="/delimitation-live" style="color:#fff;font-weight:700;text-decoration:underline">Delimitation Bill live</a> &middot; Rajya Sabha takes up the Bills on 2-3 Dec &middot; AP urban body results (30 Nov): <a href="/articles/ap-23-urban-local-bodies-polling-4-corporations-counting-30-november-2026.html" style="color:#fff;text-decoration:underline">read the report</a> &middot; <a href="/panchayat-results" style="color:#fff;text-decoration:underline">Panchayat village results</a> &middot; <a href="/ulb-results" style="color:#fff;text-decoration:underline">Search ward results</a></div>
 
 <main>
-<div style="background:#F58220;color:#1A1205;text-align:center;padding:10px 14px;font-weight:600">🗳️ Delimitation Bill 2026: <a style="color:#0B2147" href="/delimitation-live.html">Live updates</a> · <a style="color:#0B2147" href="/delimitation-news.html">All stories</a> · <a style="color:#0B2147" href="/ap-new-constituencies.html">AP new seats (estimate)</a></div>
-<div class="estrip"><div class="wrap"><a href="/panchayat-results" id="estrip">
-<span class="live"><i></i>LIVE</span><b>AP Panchayat Elections 2026</b><span class="cd" id="estrip-cd">Polling 26 Nov · 29 Nov · 2 Dec</span><span class="go">Results tracker →</span></a></div></div>
-<script>(function(){var el=document.getElementById("estrip-cd");if(!el)return;var ph=[["Phase 1","2026-11-26"],["Phase 2","2026-11-29"],["Phase 3","2026-12-02"]],now=new Date(),t="";
-for(var i=0;i<ph.length;i++){var d=new Date(ph[i][1]+"T07:00:00+05:30"),end=new Date(ph[i][1]+"T23:59:00+05:30");
-if(now<d){var days=Math.ceil((d-now)/864e5);t=ph[i][0]+" polling "+(days<=1?"tomorrow":"in "+days+" days")+" · "+d.toLocaleDateString("en-IN",{day:"numeric",month:"short",timeZone:"Asia/Kolkata"});break}
-if(now<=end){t=ph[i][0]+" polling today · counting from 2 pm";break}}
-if(!t)t="All phases polled · see results";el.textContent=t})();</script>
-<div class="wrap" style="margin:14px auto"><form action="/panchayat-results" method="get" style="display:flex;gap:8px;flex-wrap:wrap;padding:16px;border-radius:12px;background:linear-gradient(135deg,#0B2147,#163a7a);border-left:6px solid #F47920;align-items:center"><strong style="color:#fff;flex:1 1 100%;font-size:1.1rem">&#128308; Check your village sarpanch result</strong><input name="q" type="search" placeholder="Village or mandal name" aria-label="Village or mandal name" style="flex:1 1 200px;min-width:0;padding:12px 14px;border-radius:8px;border:0;font-size:1rem"><button type="submit" style="padding:12px 18px;border:0;border-radius:8px;background:#F47920;color:#fff;font-weight:800;font-size:1rem;cursor:pointer">Check result &rarr;</button></form></div>
   <section class="hero">
     <div class="wrap hero__grid">
       <div>
@@ -366,17 +355,6 @@ if(!t)t="All phases polled · see results";el.textContent=t})();</script>
     </div>
   </section>
 
-  <section class="band band--mist" id="live-now" aria-label="Live now">
-    <div class="wrap">
-      <h2><span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:#D62828;margin-right:10px;vertical-align:middle"></span>Live now</h2>
-      <p class="lede">Election Desk trackers, updated through the day in Telugu and English. Unofficial until the authority declares.</p>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px">
-        <a href="/delimitation-live" style="display:block;background:#0B2147;color:#fff;border-radius:12px;padding:18px;text-decoration:none"><span style="color:#FFD23C;font-weight:800;font-size:.8rem">LOK SABHA · VOTE 1 DEC, 4 PM</span><br><strong style="font-size:1.15rem">Delimitation Bill: Sansad TV live + Telugu updates</strong><br><span style="font-size:.92rem;opacity:.9">Official video feed with speaker points and timeline.</span></a>
-        <a href="/ulb-results" style="display:block;background:#fff;border:1px solid #DCE1EA;border-top:4px solid #F58220;border-radius:12px;padding:18px;text-decoration:none;color:#0B2147"><span style="color:#D62828;font-weight:800;font-size:.8rem">COUNTING · 30 NOV</span><br><strong style="font-size:1.15rem">AP urban bodies: search your ward result</strong><br><span style="font-size:.92rem;color:#445">4 corporations and 19 municipalities, ward by ward.</span></a>
-        <a href="/panchayat-results" style="display:block;background:#fff;border:1px solid #DCE1EA;border-top:4px solid #0B2147;border-radius:12px;padding:18px;text-decoration:none;color:#0B2147"><span style="color:#D62828;font-weight:800;font-size:.8rem">PANCHAYAT · PHASE 3 ON 2 DEC</span><br><strong style="font-size:1.15rem">Village sarpanch results: search your village</strong><br><span style="font-size:.92rem;color:#445">3,880 villages in Phase 2, by village or mandal.</span></a>
-      </div>
-    </div>
-  </section>
   <section class="quick" aria-label="Quick links">
     <div class="wrap">
       <h2>Explore</h2>
