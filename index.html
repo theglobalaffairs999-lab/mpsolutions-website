@@ -126,12 +126,6 @@ h2{font-size:clamp(1.7rem,4.4vw,2.6rem);font-weight:700;letter-spacing:-.01em}
 .estrip b{font-family:var(--display)}.estrip .cd{color:#F9B36B;font-weight:700}.estrip .go{margin-left:auto;color:#F9B36B;font-weight:700;white-space:nowrap}
 @media(max-width:700px){.estrip .go{margin-left:0}}
 @media(prefers-reduced-motion:reduce){.estrip .live i{animation:none}}
-#latest .wrap{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
-#latest h2,#latest .wrap>p{grid-column:1/-1}
-#latest .latest-card{margin-top:0;max-width:none;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
-#latest .latest-card:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(11,33,71,.1)}
-#latest .latest-card:first-of-type{grid-column:1/-1;background:#0B2147;border-color:#0B2147;border-left-color:#F58220;color:#D5DEEE}
-#latest .latest-card:first-of-type b{color:#fff;font-size:1.5rem}#latest .latest-card:first-of-type .latest-tag{color:#F9B36B}
 /* Services */
 .services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;margin-top:28px;border-top:2px solid var(--navy)}
 .svc{border-bottom:1px solid var(--line)}
@@ -285,24 +279,42 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 .wabar{padding:0 0 8px}.wabar .box{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#fff;border:1px solid #d9dee7;border-left:4px solid #F47920;border-radius:8px;padding:16px 18px}.wabar p{margin:0;color:#0F2346;min-width:0}.wabar a.btn-wa{background:#0F2346;color:#fff;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:6px;white-space:nowrap}
 @media(max-width:700px){.qgrid{grid-template-columns:1fr;gap:10px}}
 
-.intro{background:var(--navy);color:#fff;padding:clamp(26px,5vw,44px) 0 clamp(22px,4vw,32px)}
-.intro h1{color:#fff;font-weight:700;font-size:clamp(1.55rem,5.2vw,2.3rem);letter-spacing:-.01em;text-wrap:balance;max-width:24ch;margin:0}
-.intro__tag{color:var(--orange);font-weight:700;margin:8px 0 0}
-.intro__text{color:#CBD6EA;max-width:56ch;margin:10px 0 0}
-.intro__cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.chips{display:flex;gap:8px;overflow-x:auto;margin:20px -2px 0;padding:2px;scrollbar-width:none}
-.chips::-webkit-scrollbar{display:none}
-.chips a{flex:none;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 14px;font-size:.92rem;font-weight:600}
-.chips a:hover{border-color:var(--orange);color:var(--orange)}
-.feed{background:#fff;padding:clamp(24px,4vw,40px) 0}
-.feed .wrap{max-width:760px}
-.feed h2{margin:0 0 6px}
-.feed-item{display:block;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
-.feed-meta{display:block;font-size:.82rem;font-weight:600;color:var(--orange-dark)}
-.feed-item b{display:block;font:700 1.18rem/1.3 var(--display);color:var(--navy);margin:5px 0 6px;text-wrap:balance}
-.feed-item:hover b{text-decoration:underline}
+.intro{background:radial-gradient(1200px 500px at 50% -10%,#1d4a9a 0%,var(--navy) 55%,var(--navy-deep) 100%);color:#fff;padding:clamp(26px,5vw,48px) 0 clamp(28px,5vw,44px);text-align:center}
+.intro__kicker{color:#F9B36B;font-weight:600;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase}
+.intro h1{color:#fff;font-weight:800;font-size:clamp(1.6rem,5vw,2.6rem);letter-spacing:-.01em;text-wrap:balance;max-width:22ch;margin:10px auto 0}
+.intro__text{color:#CBD6EA;max-width:58ch;margin:12px auto 0}
+.teamhero{margin:26px auto 0;max-width:1100px;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.18);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.teamhero img{width:100%;height:auto}
+.intro__cta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:24px}
+.statbar{background:var(--navy-deep);color:#fff;border-top:1px solid rgba(255,255,255,.1)}
+.statbar ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center;padding:20px 0}
+.statbar b{display:block;font:800 clamp(1.5rem,5vw,2.3rem)/1.1 var(--display);color:var(--orange)}
+.statbar span{font-size:.82rem;color:#CBD6EA}
+@media(max-width:560px){.statbar ul{grid-template-columns:repeat(2,1fr);gap:14px}}
+.tiles{padding:26px 0 8px;background:var(--mist)}
+.tiles .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tile{display:block;border-radius:14px;padding:18px;text-decoration:none;color:#fff;position:relative;overflow:hidden;min-height:138px;transition:transform .15s}
+.tile:hover{transform:translateY(-3px)}
+.tile svg{width:34px;height:34px;fill:rgba(255,255,255,.95);margin-bottom:12px}
+.tile b{display:block;font:700 1.15rem/1.2 var(--display)}
+.tile span{display:block;font-size:.86rem;opacity:.9;margin-top:4px}
+.tile--a{background:linear-gradient(135deg,#0B2147,#1d4a9a)}.tile--b{background:linear-gradient(135deg,#d96c10,#f58220)}
+.tile--c{background:linear-gradient(135deg,#16356B,#0B2147)}.tile--d{background:linear-gradient(135deg,#1f8a4c,#2fb868)}
+@media(max-width:760px){.tiles .wrap{grid-template-columns:repeat(2,1fr)}}
+.feed{background:var(--mist);padding:clamp(28px,5vw,52px) 0}
+.feed .wrap{max-width:720px}
+.feed h2{margin:0}.feed__sub{color:var(--slate);margin:6px 0 22px}
+.feed-item{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:22px;text-decoration:none;color:var(--ink);box-shadow:0 4px 18px rgba(11,33,71,.07);transition:transform .15s,box-shadow .15s}
+.feed-item:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(11,33,71,.16)}
+.feed-img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;background:var(--navy)}
+.feed-item--text .feed-body{border-left:5px solid var(--orange)}
+.feed-ph{display:flex;align-items:flex-end;aspect-ratio:1200/630;padding:18px;background:linear-gradient(135deg,#0B2147,#1d4a9a 60%,#F58220);color:#fff;font:800 1.6rem/1.1 var(--display)}
+.feed-body{display:block;padding:16px 18px 20px}
+.feed-meta{display:block;font-size:.8rem;font-weight:700;color:var(--orange-dark);letter-spacing:.03em;text-transform:uppercase}
+.feed-item b{display:block;font:700 1.25rem/1.28 var(--display);color:var(--navy);margin:6px 0 8px;text-wrap:balance}
 .feed-desc{display:block;color:var(--slate);font-size:.95rem;line-height:1.5}
-.feed__all{margin:18px 0 0;font-weight:700}
+.feed-item--top .feed-item-b{font-size:1.5rem}
+.feed__all{margin:8px 0 0;text-align:center}
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 </head>
@@ -330,99 +342,102 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 <main>
   <section class="intro">
     <div class="wrap">
+      <p class="intro__kicker">Political consulting · Andhra Pradesh &amp; Telangana</p>
       <h1>Political consulting, surveys and campaign management</h1>
-      <p class="intro__tag">Janam to Janadesh</p>
-      <p class="intro__text">Big-campaign thinking, built for ward, mandal and municipal candidates in Andhra Pradesh and Telangana. Telugu-first, ward-level data, priced for local campaigns.</p>
+      <p class="intro__text">Big-campaign thinking, built for ward, mandal and municipal candidates. Telugu-first, ward-level data, priced for local campaigns.</p>
+      <figure class="teamhero">
+        <img src="/assets/team/team-hero-960.jpg" srcset="/assets/team/team-hero-960.jpg 960w, /assets/team/team-hero-1600.jpg 1600w" sizes="(max-width:1100px) 100vw, 1100px" width="1600" height="844" alt="Team MP Solutions: Peddaboina Sai Karthik, Gopaluni Sai Mahanth, Chintapalli Prakash and G. L. Narasimha Rao" fetchpriority="high">
+      </figure>
       <div class="intro__cta">
         <a class="btn btn--solid" href="#contact">Talk to us</a>
-        <a class="btn btn--ghost" href="https://whatsapp.com/channel/0029VbEKMe8I7BeBmS7iPc0I" target="_blank" rel="noopener">WhatsApp channel</a>
+        <a class="btn btn--ghost" href="https://whatsapp.com/channel/0029VbEKMe8I7BeBmS7iPc0I" target="_blank" rel="noopener">Join WhatsApp channel</a>
       </div>
-      <nav class="chips" aria-label="Quick links">
-        <a href="/panchayat-results">Village sarpanch result</a>
-        <a href="/ulb-results">Ward results</a>
-        <a href="/delimitation-live">Delimitation</a>
-        <a href="/articles/ap-deputy-mayor-vice-chairperson-posts-tdp-jana-sena-bjp-full-list-2026.html">Deputy mayors</a>
-        <a href="/contact#enquiry">Enquiry</a>
-      </nav>
+    </div>
+  </section>
+
+  <section class="statbar" aria-label="MP Solutions in numbers">
+    <div class="wrap">
+      <ul>
+        <li><b>100K+</b><span>page views in 30 days</span></li>
+        <li><b>58</b><span>research articles</span></li>
+        <li><b>28</b><span>district trackers</span></li>
+        <li><b>2</b><span>Telugu and English</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="tiles" aria-label="Explore">
+    <div class="wrap">
+      <a class="tile tile--a" href="/panchayat-results"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 6 14v4h36v-4L24 4zm-14 18v14h6V22h-6zm11 0v14h6V22h-6zm11 0v14h6V22h-6zM6 40v4h36v-4H6z"/></svg><b>Village results</b><span>Search any sarpanch result</span></a>
+      <a class="tile tile--b" href="/ulb-results"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42V18l10-6v10l10-6v10l10-6v22H6zm8-12v6h4v-6h-4zm10 0v6h4v-6h-4z"/></svg><b>Ward results</b><span>Corporations and municipalities</span></a>
+      <a class="tile tile--c" href="/delimitation-live"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4a20 20 0 1 0 0 40 20 20 0 0 0 0-40zm0 6a14 14 0 0 1 14 14H24V10z"/></svg><b>Delimitation</b><span>Seats, votes and what changes</span></a>
+      <a class="tile tile--d" href="/contact#enquiry"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 10h36v24H18l-10 8v-8H6V10z"/></svg><b>Start a campaign</b><span>Talk to our team</span></a>
     </div>
   </section>
 
   <section class="feed" id="latest">
     <div class="wrap">
       <h2>Latest analysis</h2>
+      <p class="feed__sub">Fresh data and explainers, newest first.</p>
 <!--LATEST:START-->
       <a class="feed-item" href="/articles/ap-panchayat-2026-final-tally-three-phases-nda-9146-of-13132-sarpanch-posts.html">
-        <span class="feed-meta"><time datetime="2026-12-07">7 Dec 2026</time> · Panchayat</span>
-        <b>AP Panchayat 2026 Final Tally: NDA 9,146 of 13,132 Sarpanch Posts</b>
-        <span class="feed-desc">Three-phase result of the 2026 AP gram panchayat polls: NDA 9,146 of 13,132 sarpanch posts, phase-wise TDP, Janasena, BJP and YSRCP-backed figures, and what the…</span>
+        
+        <span class="feed-body">
+          <span class="feed-meta"><time datetime="2026-12-07">7 Dec 2026</time> · Panchayat</span>
+          <b>AP Panchayat 2026 Final Tally: NDA 9,146 of 13,132 Sarpanch Posts</b>
+          <span class="feed-desc">Three-phase result of the 2026 AP gram panchayat polls: NDA 9,146 of 13,132 sarpanch posts, phase-wise TDP, Janasena, BJP and YSRCP-backed figures, and what the…</span>
+        </span>
       </a>
       <a class="feed-item" href="/articles/2027-poll-states-voter-rolls-sir-ssr-up-punjab-uttarakhand-goa-manipur.html">
-        <span class="feed-meta"><time datetime="2026-12-07">7 Dec 2026</time> · Voter rolls</span>
-        <b>2027 poll states: 2.28 crore fewer voters after SIR, 20.7 lakh added back in draft rolls</b>
-        <span class="feed-desc">Voter rolls in UP, Punjab, Uttarakhand, Goa and Manipur before and after the SIR, the November SSR drafts, electors per seat and key dates before the 2027 Assembly polls.</span>
+        <img class="feed-img" src="/articles/img/og-2027-poll-states-voter-rolls-sir-ssr-up-punjab-uttarakhand-goa-manipur.jpg" alt="" width="1200" height="630" loading="lazy">
+        <span class="feed-body">
+          <span class="feed-meta"><time datetime="2026-12-07">7 Dec 2026</time> · Voter rolls</span>
+          <b>2027 poll states: 2.28 crore fewer voters after SIR, 20.7 lakh added back in draft rolls</b>
+          <span class="feed-desc">Voter rolls in UP, Punjab, Uttarakhand, Goa and Manipur before and after the SIR, the November SSR drafts, electors per seat and key dates before the 2027 Assembly polls.</span>
+        </span>
       </a>
       <a class="feed-item" href="/articles/ap-assembly-7-december-ratify-132nd-amendment-14-of-28-states-schedule-2026.html">
-        <span class="feed-meta"><time datetime="2026-12-06">6 Dec 2026</time> · Delimitation</span>
-        <b>AP Assembly meets on 7 December to ratify the 132nd Amendment: 14 of 28 states needed, 14 sittings lined up</b>
-        <span class="feed-desc">AP Assembly and Council meet on 7 Dec to ratify the delimitation and women&#x27;s quota amendment. 14 of 28 states needed: state-wise sitting dates, AP party strength, GST…</span>
+        <img class="feed-img" src="/articles/img/og-ap-assembly-7-december-ratify-132nd-amendment-14-of-28-states-schedule-2026.jpg" alt="" width="1200" height="630" loading="lazy">
+        <span class="feed-body">
+          <span class="feed-meta"><time datetime="2026-12-06">6 Dec 2026</time> · Delimitation</span>
+          <b>AP Assembly meets on 7 December to ratify the 132nd Amendment: 14 of 28 states needed, 14 sittings lined up</b>
+          <span class="feed-desc">AP Assembly and Council meet on 7 Dec to ratify the delimitation and women&#x27;s quota amendment. 14 of 28 states needed: state-wise sitting dates, AP party strength, GST…</span>
+        </span>
       </a>
       <a class="feed-item" href="/articles/rayalaseema-delimitation-2026-69-assembly-seats-24-new-district-wise-list.html">
-        <span class="feed-meta"><time datetime="2026-12-04">4 Dec 2026</time> · Delimitation</span>
-        <b>Rayalaseema delimitation 2026: 69 assembly seats, 24 new, district-wise list (Chittoor, Kadapa, Kurnool, Anantapur)</b>
-        <span class="feed-desc">Rayalaseema&#x27;s projected 69 assembly seats after delimitation, 24 of them new: full Chittoor, Kadapa, Kurnool and Anantapur lists with reservations. Unofficial projection.</span>
+        <img class="feed-img" src="/articles/img/og-delimitation-50-percent-lok-sabha-seats-cabinet-freeze-2051-andhra-pradesh-analysis-2026.jpg" alt="" width="1200" height="630" loading="lazy">
+        <span class="feed-body">
+          <span class="feed-meta"><time datetime="2026-12-04">4 Dec 2026</time> · Delimitation</span>
+          <b>Rayalaseema delimitation 2026: 69 assembly seats, 24 new, district-wise list (Chittoor, Kadapa, Kurnool, Anantapur)</b>
+          <span class="feed-desc">Rayalaseema&#x27;s projected 69 assembly seats after delimitation, 24 of them new: full Chittoor, Kadapa, Kurnool and Anantapur lists with reservations. Unofficial projection.</span>
+        </span>
       </a>
       <a class="feed-item" href="/articles/delimitation-bill-rajya-sabha-passes-177-65-parliament-clears-ap-telangana-what-next.html">
-        <span class="feed-meta"><time datetime="2026-12-03">3 Dec 2026</time> · Delimitation</span>
-        <b>Parliament passes Delimitation Bill: Rajya Sabha 177-65. What it means for AP and Telangana</b>
-        <span class="feed-desc">Rajya Sabha passed the delimitation package on 3 Dec 2026, 177 for and 65 against, after the Lok Sabha vote of 363-166. State ratification, the Delimitation…</span>
+        <img class="feed-img" src="/articles/img/og-delimitation-50-percent-lok-sabha-seats-cabinet-freeze-2051-andhra-pradesh-analysis-2026.jpg" alt="" width="1200" height="630" loading="lazy">
+        <span class="feed-body">
+          <span class="feed-meta"><time datetime="2026-12-03">3 Dec 2026</time> · Delimitation</span>
+          <b>Parliament passes Delimitation Bill: Rajya Sabha 177-65. What it means for AP and Telangana</b>
+          <span class="feed-desc">Rajya Sabha passed the delimitation package on 3 Dec 2026, 177 for and 65 against, after the Lok Sabha vote of 363-166. State ratification, the Delimitation…</span>
+        </span>
       </a>
       <a class="feed-item" href="/articles/ap-panchayat-phase-3-turnout-81-44-percent-district-wise-three-phases-vs-2021.html">
-        <span class="feed-meta"><time datetime="2026-12-03">3 Dec 2026</time> · Panchayat</span>
-        <b>AP panchayat Phase 3 turnout 81.44%: highest of three phases and above 2021, all 25 districts</b>
-        <span class="feed-desc">Phase 3 of the AP gram panchayat polls on 2 Dec 2026 recorded 81.44% turnout (SEC), the highest of the three phases and 0.73 points above Phase 3 of 2021, in a poll…</span>
+        <img class="feed-img" src="/articles/img/og-ap-panchayat-phase-3-turnout-81-44-percent-district-wise-three-phases-vs-2021.jpg" alt="" width="1200" height="630" loading="lazy">
+        <span class="feed-body">
+          <span class="feed-meta"><time datetime="2026-12-03">3 Dec 2026</time> · Panchayat</span>
+          <b>AP panchayat Phase 3 turnout 81.44%: highest of three phases and above 2021, all 25 districts</b>
+          <span class="feed-desc">Phase 3 of the AP gram panchayat polls on 2 Dec 2026 recorded 81.44% turnout (SEC), the highest of the three phases and 0.73 points above Phase 3 of 2021, in a poll…</span>
+        </span>
       </a>
       <a class="feed-item" href="/articles/ap-panchayat-phase-3-polling-2-december-2026-voters-sensitive-booths-turnout.html">
-        <span class="feed-meta"><time datetime="2026-12-02">2 Dec 2026</time> · Panchayat</span>
-        <b>AP panchayat Phase 3 polling: 61.21% by 11 am; 74.50 lakh voters, 1,537 hypersensitive centres</b>
-        <span class="feed-desc">Phase 3 of the AP gram panchayat polls, 2 Dec 2026: turnout 26.55% by 9 am and 61.21% by 11 am (provisional), district-wise 9 am table; 3,361 panchayats, 74,50,453…</span>
-      </a>
-      <a class="feed-item" href="/articles/fact-check-delimitation-south-india-195-mps-north-631-majority-414.html">
-        <span class="feed-meta"><time datetime="2026-12-01">1 Dec 2026</time> · Delimitation</span>
-        <b>Fact Check: South 195 MPs, North 631 After Delimitation? What’s True</b>
-        <span class="feed-desc">Viral post: South 195 MPs, North 631, majority 414. The South total is right, &#x27;North&#x27; is mislabelled, and the South’s share stays about 24%. See the numbers.</span>
-      </a>
-      <a class="feed-item" href="/articles/delimitation-faq-will-my-constituency-change-ap-telangana-12-questions.html">
-        <span class="feed-meta"><time datetime="2026-12-01">1 Dec 2026</time> · Delimitation</span>
-        <b>Will my constituency change? Delimitation 2026 FAQ: 12 questions answered</b>
-        <span class="feed-desc">Delimitation FAQ after the Lok Sabha vote: will my constituency change, is there a list, AP and Telangana seat estimates, women&#x27;s and SC/ST seats, objections, 2029…</span>
-      </a>
-      <a class="feed-item" href="/articles/delimitation-2026-up-bihar-maharashtra-biggest-seat-gains-state-share.html">
-        <span class="feed-meta"><time datetime="2026-12-01">1 Dec 2026</time> · Delimitation</span>
-        <b>UP, Maharashtra, Bihar get the most new seats. So why don&#x27;t they gain share?</b>
-        <span class="feed-desc">After the Lok Sabha vote, UP rises from 80 to about 120 MPs, Maharashtra 48 to 72, Bihar 40 to 60 (unofficial). Top-10 state table, north vs south numbers, and why…</span>
-      </a>
-      <a class="feed-item" href="/articles/delimitation-2051-freeze-explained-1971-census-ap-telangana-seat-share.html">
-        <span class="feed-meta"><time datetime="2026-12-01">1 Dec 2026</time> · Delimitation</span>
-        <b>The 2051 freeze explained: why the Delimitation Bill keeps 1971 seat shares, and what happens after</b>
-        <span class="feed-desc">The 132nd Amendment extends the inter-state Lok Sabha seat freeze to 2051 on 1971 census shares, with a uniform 50% rise. History since 1976, what it means for AP and…</span>
-      </a>
-      <a class="feed-item" href="/articles/delimitation-commission-2026-who-sits-on-it-process-timeline-2029.html">
-        <span class="feed-meta"><time datetime="2026-12-01">1 Dec 2026</time> · Delimitation</span>
-        <b>Delimitation Commission 2026: who sits on it, how it will redraw seats, and can it finish by 2029?</b>
-        <span class="feed-desc">The new three-member Delimitation Commission: Supreme Court judge chair, CEC nominee, State Election Commissioner, 10 associate MPs and MLAs per state, 2011 census,…</span>
-      </a>
-      <a class="feed-item" href="/articles/delimitation-bill-lok-sabha-result-363-166-what-it-means-ap-telangana.html">
-        <span class="feed-meta"><time datetime="2026-12-01">1 Dec 2026</time> · Delimitation</span>
-        <b>Delimitation Bill: Lok Sabha passes it 363-166. What it means for AP and Telangana</b>
-        <span class="feed-desc">Lok Sabha passed the Constitution (132nd Amendment) and Delimitation (Second) Bills 363-166 on 1 Dec 2026. Two-thirds math, April comparison, AP and Telangana seat…</span>
-      </a>
-      <a class="feed-item" href="/articles/womens-reservation-delimitation-2026-one-third-seats-rotation-ap-telangana.html">
-        <span class="feed-meta"><time datetime="2026-12-01">1 Dec 2026</time> · Delimitation</span>
-        <b>Women&#x27;s reservation after delimitation: how one-third of seats will be chosen, and the rotation question</b>
-        <span class="feed-desc">How the one-third women&#x27;s quota will work after delimitation: who picks reserved seats, AP and Telangana estimates (about 88 and 60 Assembly seats), the 2041 sunset…</span>
+        <img class="feed-img" src="/articles/img/og-ap-panchayat-phase-3-polling-2-december-2026-voters-sensitive-booths-turnout.jpg" alt="" width="1200" height="630" loading="lazy">
+        <span class="feed-body">
+          <span class="feed-meta"><time datetime="2026-12-02">2 Dec 2026</time> · Panchayat</span>
+          <b>AP panchayat Phase 3 polling: 61.21% by 11 am; 74.50 lakh voters, 1,537 hypersensitive centres</b>
+          <span class="feed-desc">Phase 3 of the AP gram panchayat polls, 2 Dec 2026: turnout 26.55% by 9 am and 61.21% by 11 am (provisional), district-wise 9 am table; 3,361 panchayats, 74,50,453…</span>
+        </span>
       </a>
       <!--LATEST:END-->
-      <p class="feed__all"><a href="/articles/">All articles →</a></p>
+      <p class="feed__all"><a class="btn btn--line" href="/articles/">See all articles</a></p>
     </div>
   </section>
 
@@ -463,16 +478,7 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
     </div>
   </section>
 
-<section class="proof" aria-label="MP Solutions in numbers">
-    <div class="wrap">
-      <ul>
-        <li><b>100K+</b><span>Monthly page views (Google Analytics, 30 days to 3 Dec 2026)</span></li>
-        <li><b>56</b><span>Research articles and explainers</span></li>
-        <li><b>28</b><span>District result trackers</span></li>
-        <li><b>2</b><span>Languages: Telugu and English</span></li>
-      </ul>
-    </div>
-  </section>
+
 
   <section class="band" id="why-mp">
     <div class="wrap">
