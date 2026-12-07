@@ -2,7 +2,7 @@
 """Regenerates the 'Latest analysis' list on index.html from articles/*.html,
 newest first by datePublished. Run from repo root: python3 tools/build_latest.py"""
 import re, glob, html
-N = 7
+N = 24
 rows = []
 for f in glob.glob('articles/*.html'):
     if f.endswith('index.html'):
@@ -32,16 +32,15 @@ for d, tag, title, desc, name, img in rows[:N]:
     if len(desc) > 170:
         desc = desc[:167].rsplit(' ', 1)[0] + '…'
     pic = (f'<img class="feed-img" src="{img}" alt="" width="1200" height="630" loading="lazy">' if img
-           else '')
+           else '<span class="feed-img feed-img--none" aria-hidden="true"></span>')
     out.append(f'''      <a class="feed-item" href="/articles/{name}">
         {pic}
         <span class="feed-body">
           <span class="feed-meta"><time datetime="{d[:10]}">{label}</time> · {tag}</span>
           <b>{html.escape(title)}</b>
-          <span class="feed-desc">{html.escape(desc)}</span>
         </span>
       </a>''')
-block = '<!--LATEST:START-->\n' + '\n'.join(out) + '\n      <!--LATEST:END-->'
+block = '<!--LATEST:START-->\n      <div class="feed-box" tabindex="0" role="region" aria-label="Latest analysis, scrollable">\n' + '\n'.join(out) + '\n      </div>\n      <!--LATEST:END-->'
 p = 'index.html'
 s = open(p, encoding='utf8').read()
 s2 = re.sub(r'<!--LATEST:START-->.*?<!--LATEST:END-->', lambda m: block, s, flags=re.S)
