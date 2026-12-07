@@ -304,6 +304,9 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 .feed{background:var(--mist);padding:clamp(28px,5vw,52px) 0}
 .feed .wrap{max-width:720px}
 .feed h2{margin:0}.feed__sub{color:var(--slate);margin:6px 0 22px}
+#live-results{display:none;scroll-margin-top:80px}
+#live-results:target{display:block}
+#live-results .table-wrap{max-height:520px;overflow:auto}
 .feed-box{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 4px 18px rgba(11,33,71,.07);max-height:470px;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 .feed-item{display:flex;gap:14px;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
 .feed-item:last-child{border-bottom:0}
@@ -369,7 +372,7 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
   <section class="tiles" aria-label="Explore">
     <div class="wrap">
       <a class="tile tile--a" href="/panchayat-results"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 6 14v4h36v-4L24 4zm-14 18v14h6V22h-6zm11 0v14h6V22h-6zm11 0v14h6V22h-6zM6 40v4h36v-4H6z"/></svg><b>Village results</b><span>Search any sarpanch result</span></a>
-      <a class="tile tile--b" href="/ulb-results"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42V18l10-6v10l10-6v10l10-6v22H6zm8-12v6h4v-6h-4zm10 0v6h4v-6h-4z"/></svg><b>Ward results</b><span>Corporations and municipalities</span></a>
+      <a class="tile tile--b" href="#live-results"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42V18l10-6v10l10-6v10l10-6v22H6zm8-12v6h4v-6h-4zm10 0v6h4v-6h-4z"/></svg><b>Ward results</b><span>Corporations and municipalities</span></a>
       <a class="tile tile--c" href="/delimitation-live"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4a20 20 0 1 0 0 40 20 20 0 0 0 0-40zm0 6a14 14 0 0 1 14 14H24V10z"/></svg><b>Delimitation</b><span>Seats, votes and what changes</span></a>
       <a class="tile tile--d" href="/contact#enquiry"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 10h36v24H18l-10 8v-8H6V10z"/></svg><b>Start a campaign</b><span>Talk to our team</span></a>
     </div>
@@ -705,8 +708,9 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 <a href="/delimitation-live#vote-board" style="background:#F58220;color:#1A1205;font-weight:800;text-align:center;padding:14px 18px;border-radius:8px;text-decoration:none">See the vote record &rarr;</a>
 <a href="/delimitation-state-wise-seats" style="background:#fff;color:#0B2147;font-weight:700;text-align:center;padding:12px 18px;border-radius:8px;text-decoration:none">State-wise seats (all 36)</a>
 <a href="/ap-new-constituencies" style="color:#F9B36B;text-align:center;font-weight:600">AP: 175 &rarr; 263 district-wise (Telugu)</a></div></div></div></section>
-<section class="band" id="live-results">
+<section class="band" id="live-results" aria-label="Ward results tracker">
     <div class="wrap">
+      <p style="margin:0 0 10px"><a href="#latest" style="font-weight:700;color:var(--navy)">&larr; Close ward results</a> &nbsp;·&nbsp; <a href="/ulb-results" style="font-weight:700;color:var(--orange-dark)">Search your ward</a></p>
       <div class="results-head">
         <div>
           <h2>AP Municipal Elections 2026 results (tracker)</h2>
