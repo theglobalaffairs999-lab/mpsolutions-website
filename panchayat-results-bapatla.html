@@ -150,7 +150,7 @@ let P=[];if(q&&q.length>1){const w=q?q.split(" "):[];P=places.filter(x=>x.d===DI
 const PH={1:"Phase 1 · 26 Nov (likely, check your notice)",2:"Phase 2 · 29 Nov",3:"Phase 3 · 2 Dec",0:"No panchayat polling listed for this mandal"};
 $("res").innerHTML+=P.map(x=>`<div class="rc" style="border-left-color:#5B667A"><b>${esc(x.m)} mandal</b><div class="m">${esc(x.d)} district</div><div class="w"><strong>${PH[x.p]||""}</strong>${x.p?". Village results appear here after counting starts at 2 pm.":""}</div><span class="tag">Awaiting results</span></div>`).join("");
 const none=!L.length&&!P.length&&(q||p);$("none").hidden=!none;if(none)$("shn").href="https://wa.me/?text="+encodeURIComponent("Bapatla sarpanch results 2026, search your village: https://mpsolutionsindia.com/panchayat-results-bapatla")}
-let dt;$("q").addEventListener("input",()=>{clearTimeout(dt);dt=setTimeout(draw,120)});["fd","fp"].forEach(i=>$(i).addEventListener("input",draw));try{const u=new URLSearchParams(location.search).get("q");if(u)$("q").value=u}catch(e){}load();setInterval(()=>{if(!document.hidden)load()},60000);
+let dt;$("q").addEventListener("input",()=>{clearTimeout(dt);dt=setTimeout(draw,120)});["fd","fp"].forEach(i=>$(i).addEventListener("input",draw));try{const u=new URLSearchParams(location.search).get("q");if(u)$("q").value=u}catch(e){}load();
 })();
 </script>
 <aside class="ig-follow" style="max-width:860px;margin:8px auto 40px;padding:0 clamp(18px,4.5vw,44px)"><div style="background:#0B2147;color:#fff;border-radius:10px;border-left:6px solid #F58220;padding:20px 22px">
