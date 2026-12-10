@@ -805,7 +805,6 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 <script>
 (() => {
   const RESULTS_CSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRN0Z0cnGgy1yQKorTCrPJZMVwcO50Ac1_k_kxqf2IWEKet6P9ZG4bhER0cTIlmsXvYFY5MEQpFN6a8/pub?gid=16413906&single=true&output=csv";
-  const REFRESH_INTERVAL = 60000;
   const parties = [
     {key:"tdp",name:"TDP",color:"#C99700"},{key:"ysrcp",name:"YSRCP",color:"#1F6FB5"},
     {key:"jsp",name:"JSP",color:"#A81E4A"},{key:"bjp",name:"BJP",color:"#EE801A"},{key:"others",name:"Others",color:"#23936A"}
@@ -1025,7 +1024,6 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
     top.addEventListener("click", () => window.scrollTo({top: 0, behavior: "smooth"}));
 
     loadResults();
-    setInterval(() => { if (!document.hidden) loadResults(); }, REFRESH_INTERVAL);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();
