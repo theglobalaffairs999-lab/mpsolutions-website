@@ -387,7 +387,8 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
         </div>
       </div>
       <div class="toolbar">
-        <span id="mp-status" role="status">Connecting to results…</span>
+        <span id="mp-status" role="status">AP Municipal Elections 2026: final results (loading ward-wise table)</span>
+        <noscript><span>Enable JavaScript to see the table, or open the <a href="/ulb-results">full municipal results page</a>.</span></noscript>
         <button id="mp-refresh" class="btn btn--line" type="button">Refresh results</button>
       </div>
       <div class="summary">
@@ -931,7 +932,7 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 
   async function loadResults() {
     const status = $("mp-status"), button = $("mp-refresh");
-    button.disabled = true; status.textContent = "Connecting to results…";
+    button.disabled = true; status.textContent = "Loading final results…";
     try {
       const rows = await fetchCSV(RESULTS_CSV);
       if (rows.length < 2) throw new Error("No election records found in the published sheet.");
