@@ -108,7 +108,7 @@ document.getElementById("vb-ayes").textContent=d.ayes==null?"--":d.ayes;document
 var r=document.getElementById("vb-res");r.textContent=d.result||"Awaiting";r.parentNode.style.background=/pass/i.test(d.result)?"#1F8B4C":/fail|defeat/i.test(d.result)?"#C8102E":"#5B667A";
 document.getElementById("vb-target").textContent="Needed: "+d.target;document.getElementById("vb-april").textContent=d.april;
 document.getElementById("vb-parties").innerHTML=d.parties.map(function(x){var c=C[x.s]||C.unk;return '<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #E7EAF0"><span style="flex:0 0 auto;background:'+c[0]+';color:#fff;font:700 .72rem Public Sans,Arial;padding:4px 8px;border-radius:5px;min-width:92px;text-align:center">'+c[1]+'</span><div><b>'+e(x.p)+'</b><br><small style="color:#5B667A">'+e(x.n)+(x.src?' ('+e(x.src)+')':'')+'</small></div></div>'}).join("")})}
-L();setInterval(L,60000)})();</script></section>
+L()})();</script></section>
 
 <p style="background:#0B2147;color:#fff;border-radius:8px;padding:12px 14px;margin-bottom:18px">📰 <b>All delimitation stories and analysis:</b> <a style="color:#F9B36B" href="/delimitation-news.html">Delimitation news page</a> <span lang="te">| అన్ని డీలిమిటేషన్ కథనాలు</span></p>
 <div class="card" style="margin:0 0 18px;border-left:4px solid #F58220"><p style="margin:0"><strong>AP కొత్త నియోజకవర్గాల అంచనా (తెలుగులో):</strong> <a href="/ap-new-constituencies">175 → 263, జిల్లాల వారీగా, రిజర్వేషన్ తో</a> · <a href="/ap-delimitation-projection">263 సీట్ల PDF నిజమా?</a> · <a href="/delimitation-state-wise-seats"><b>All states: MP &amp; MLA seat estimate</b></a></p></div>
@@ -131,7 +131,7 @@ function load(){fetch("/assets/delimitation-live.json",{cache:"no-cache"}).then(
 $("dl-key").innerHTML="<b>Key facts / ముఖ్యాంశాలు</b><ul style='margin:8px 0 0;padding-left:18px'>"+(j.key||[]).map(function(k){return "<li>"+esc(k.en)+"<br><span lang='te'>"+esc(k.te)+"</span></li>"}).join("")+"</ul>";
 $("dl-feed").innerHTML=(j.items||[]).map(function(i){return "<div style='border-left:3px solid #0B2147;padding:6px 0 6px 14px;margin:0 0 14px'><div style='font-size:.85rem;color:#5B667A'><b>"+esc(i.t)+"</b> &middot; "+esc(i.src)+"</div><div>"+esc(i.en)+"</div><div lang='te'>"+esc(i.te)+"</div></div>"}).join("");
 $("dl-upd").textContent="Updated "+(j.updated||"")+ago(j.updated)}).catch(function(){})}
-load();setInterval(load,90000)})();
+load()})();
 </script>
 
 <aside class="ig-follow" style="max-width:860px;margin:8px auto 40px;padding:0 clamp(18px,4.5vw,44px)"><div style="background:#0B2147;color:#fff;border-radius:10px;border-left:6px solid #F58220;padding:20px 22px">
