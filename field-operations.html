@@ -7,10 +7,10 @@
 <script>/* contact-tracking */document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a'):null;if(!a||typeof gtag!=='function')return;var h=a.getAttribute('href')||'';var n=h.indexOf('mailto:')===0?'contact_email_click':h.indexOf('instagram.com')>-1?'instagram_click':h.indexOf('/contact')>-1?'contact_link_click':'';if(n)gtag('event',n,{page_path:location.pathname})});if(location.pathname.indexOf('/contact')===0&&typeof gtag==='function')gtag('event','contact_page_view',{page_path:location.pathname});</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Field Operations Platform | MP Solutions</title>
+<title>Political Field Operations Platform | MP Solutions</title>
 <meta name="description" content="How MP Solutions runs campaign field operations: constituency-wise data, booth survey tracking, field team tasks and daily reports, with a private portal for our team and clients in Andhra Pradesh and Telangana.">
 <link rel="canonical" href="https://mpsolutionsindia.com/field-operations.html">
-<meta property="og:title" content="Field Operations Platform | MP Solutions">
+<meta property="og:title" content="Political Field Operations Platform | MP Solutions">
 <meta property="og:description" content="How MP Solutions runs campaign field operations: constituency-wise data, booth survey tracking, field team tasks and daily reports, with a private portal for our team and clients in Andhra Pradesh and Telangana.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mpsolutionsindia.com/field-operations.html">
@@ -71,6 +71,14 @@ footer nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-bottom:12px}footer na
 footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 @media(max-width:900px){.menu-btn{display:block}.nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--navy-deep);padding:8px clamp(18px,4.5vw,44px) 18px;border-bottom:1px solid rgba(255,255,255,.14)}
 .nav.is-open{display:flex}.nav a{padding:14px 6px;border-bottom:1px solid rgba(255,255,255,.1)}}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.btn--ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55)}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:18px 0}
+.vgrid details{border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:8px;background:#fff;padding:14px 16px}
+.vgrid summary{cursor:pointer;font:700 1.02rem/1.3 var(--display);color:var(--navy);list-style:none}.vgrid summary::-webkit-details-marker{display:none}
+.vgrid summary span{display:block;font:500 .88rem/1.4 var(--body);color:var(--slate);margin-top:4px}
+.vgrid details p{margin:10px 0 0!important;font-size:.93rem;color:var(--ink)}.vgrid .n{color:var(--orange);margin-right:6px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}.stats div{background:var(--navy);color:#fff;border-radius:8px;padding:16px;text-align:center}
+.stats b{display:block;font:800 1.8rem/1 var(--display)}.stats span{font-size:.85rem;color:#D5DEEE}
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 </head>
@@ -79,35 +87,33 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 <a class="brand" href="/"><img src="/mp-logo.png" alt="" width="42" height="42"><span>MP Solutions<small>Janam to Janadesh</small></span></a>
 <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
 <nav class="nav" id="nav" aria-label="Main navigation">
-<a href="/">Home</a><a href="/#services">Services</a><a href="/about.html">About</a><a href="/#live-results">Election results</a><a href="/articles/">Articles</a><a href="/contact#enquiry" class="nav__enq">Enquiry</a><a href="/contact">Contact</a>
+<a href="/">Home</a><a href="/#services">Services</a><a href="/about.html">About</a><a href="/#live-results">Election results</a><a href="/articles/">Articles</a><a href="/contact#enquiry" class="nav__enq">Enquiry</a><a href="/contact">Contact</a><a href="https://claude.ai/artifact/F73A4xeQxgqmYY6PVKLfhk" target="_blank" rel="noopener" class="nav__cta" style="background:#16356B">Staff login</a>
 </nav></div></header>
-<div class="page-head"><div class="wrap"><h1>Field operations, run from one dashboard</h1><p>Constituency-wise data, booth survey tracking, field team tasks and daily reports in one private portal, for MP Solutions staff and for clients.</p><p style="margin-top:18px"><a class="btn" href="/contact#enquiry">Request a demo</a></p></div></div>
+<div class="page-head"><div class="wrap"><h1>A complete political field operations platform</h1><p>Organise, monitor, coordinate and report: constituency data, surveys, field teams and daily reports in one private portal, for our staff and our clients.</p><div class="hero-cta"><a class="btn" href="/contact#enquiry">Request our services</a><a class="btn btn--ghost" href="https://claude.ai/artifact/F73A4xeQxgqmYY6PVKLfhk" target="_blank" rel="noopener">Staff login</a></div></div></div>
 <main class="article"><div class="wrap">
-<p>A campaign is won or lost in the field, on the ground, booth by booth. Field work only holds together when everyone sees the same numbers. We run each engagement from a private portal that organises the work by parliamentary constituency, so the team and the client always see the same picture.</p>
-<h2>What the portal tracks</h2>
-<div class="svc-grid">
-<div><h3>Constituency overview</h3><p>All 25 Andhra Pradesh parliamentary constituencies in one view: status, coordinator, booth coverage and survey progress, with local issues and field notes for each.</p></div>
-<div><h3>Field team tracking</h3><p>A named coordinator and a clear status for every constituency, so nothing waits on a phone call to find out where it stands.</p></div>
-<div><h3>Booth survey data</h3><p>Booth-wise survey records with mandal, voter mood and key local issue, entered by field staff from their phones.</p></div>
-<div><h3>Tasks and reports</h3><p>Tasks assigned to team members with due dates and status, and daily field reports in one place for review.</p></div>
-</div>
-<h2>Who sees what</h2>
-<ul>
-<li><strong>Admin:</strong> sees every constituency, booth record, task and report, and can edit or remove entries.</li>
-<li><strong>Field employees:</strong> enter and update booth surveys, tasks and reports.</li>
-<li><strong>Client view:</strong> a read-only overview of constituency progress. Booth-level data, tasks and reports are not shown.</li>
-</ul>
-<p>Access is by invitation only. Nothing in the portal is public.</p>
-<h2>How an engagement runs</h2>
+<p>A campaign is decided in the field, booth by booth. Field work holds together only when everyone sees the same numbers. We run each engagement from a private portal organised by constituency, so our team and the client see one picture.</p>
+<h2>Ten service areas</h2>
+<p>Tap a card for details.</p>
+<div class="vgrid"><details><summary><span class="n">01</span>Constituency Intelligence<span>See the whole constituency, clearly.</span></summary><p>Past results, turnout, reservation history and local issues for a constituency, compiled from official sources into one reference view that the whole team works from.</p></details><details><summary><span class="n">02</span>Voter Mapping<span>Know where your voters are.</span></summary><p>Area-wise and booth-wise mapping of the electorate, so outreach reaches the right village, ward and booth instead of being spread thin.</p></details><details><summary><span class="n">03</span>Voter List Management<span>Make the electoral roll workable.</span></summary><p>Organising the published electoral roll by booth and area so teams can check coverage and flag gaps such as missing or duplicate entries for correction through official channels.</p></details><details><summary><span class="n">04</span>Survey Management<span>From questions to conclusions.</span></summary><p>Questionnaire design, sampling, Telugu and English field teams, and a written report. Only aggregated, area-level findings are shared; individual responses stay confidential.</p></details><details><summary><span class="n">05</span>Ground Report Management<span>Every field story, on record.</span></summary><p>Daily reports from the field, with the local issue, the source and the date, reviewed in one place instead of scattered across chats.</p></details><details><summary><span class="n">06</span>Poll Management<span>Polling day, run with precision.</span></summary><p>Booth-wise coordination plans, agent briefing material and a polling-day checklist, prepared within the Election Commission rules.</p></details><details><summary><span class="n">07</span>Social Media Management<span>Your digital presence, under control.</span></summary><p>Telugu reels, creatives and daily content calendars, fact-checked and written to remain within platform and election-law rules.</p></details><details><summary><span class="n">08</span>Team and Leader Management<span>Know who carries your effort.</span></summary><p>A directory of team members, their area and role, so responsibility for each booth and mandal is clear.</p></details><details><summary><span class="n">09</span>Event Management<span>Every gathering, delivered with purpose.</span></summary><p>Planning and logistics for public meetings, padayatras and volunteer meets, with volunteer assignments and a follow-up report.</p></details><details><summary><span class="n">10</span>Field Support Command<span>Support for your team, in one place.</span></summary><p>A support desk for coordinators in the field: questions, escalations and task follow-up tracked until they are closed.</p></details></div>
+<h2>One disciplined workflow</h2>
 <ol class="steps">
-<li><strong>Scope.</strong> We agree the constituencies, the survey plan and the team size with you.</li>
-<li><strong>Set up.</strong> Your constituencies and coordinators are added to the portal and invitations go out to the team.</li>
-<li><strong>Field work.</strong> Staff record booth surveys, tasks and daily reports from their phones.</li>
-<li><strong>Review.</strong> You see progress on the client view, and we walk you through the findings.</li>
+<li><strong>Organise.</strong> Constituencies, coordinators, booths and geography are set up in one secure system.</li>
+<li><strong>Monitor.</strong> Field activity, surveys and local issues are tracked as they come in.</li>
+<li><strong>Coordinate.</strong> Tasks, teams, events and polling-day plans are aligned from one place.</li>
+<li><strong>Report.</strong> Ground activity is turned into dated, source-noted reports for review.</li>
 </ol>
-<h2>Data and confidentiality</h2>
-<div class="card"><p style="margin:0">Client data stays inside the portal and is never published on this website. We record what the field team actually finds, and we do not promise any election result. MP Solutions works with clients of any party and is not affiliated with any party or government body.</p></div>
-<p style="margin-top:26px"><a class="btn" href="/contact#enquiry">Request a demo</a></p>
+<div class="stats"><div><b>25</b><span>Andhra Pradesh parliamentary constituencies set up in the portal</span></div><div><b>3</b><span>access levels: admin, field employee, client</span></div><div><b>2</b><span>states we work in: Andhra Pradesh and Telangana</span></div></div>
+<h2>Security and access</h2>
+<ul>
+<li><strong>Role-based access.</strong> Admin sees everything, field employees enter and update data, clients get a read-only progress view.</li>
+<li><strong>Access by invitation only.</strong> Nothing in the portal is public, and new users are approved before they can log in.</li>
+<li><strong>Constituency-wise visibility.</strong> Field staff are assigned to their own constituency.</li>
+<li><strong>Aggregated data only.</strong> We record area-level findings, not individual voters' details.</li>
+</ul>
+<div class="card"><p style="margin:0">Client data stays inside the portal and is never published on this website. We record what the field team actually finds and do not promise any election result. MP Solutions works with clients of any party and is not affiliated with any party or government body.</p></div>
+<h2>Get started</h2>
+<p>Tell us the constituency and what you need. We reply with a proposal within two working days.</p>
+<p style="margin-top:18px"><a class="btn" href="/contact#enquiry">Request our services</a></p>
 <p>See also our <a href="/research-services.html">research and data services</a>, or email <a href="mailto:theglobalaffairs999@gmail.com?subject=Field%20operations%20enquiry">theglobalaffairs999@gmail.com</a>.</p>
 </div></main>
 <footer><div class="wrap">
