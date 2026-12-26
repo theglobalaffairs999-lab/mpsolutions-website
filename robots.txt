@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /index-old.html
+Disallow: /employee/
 
 Sitemap: https://mpsolutionsindia.com/sitemap.xml
 Sitemap: https://mpsolutionsindia.com/news-sitemap.xml

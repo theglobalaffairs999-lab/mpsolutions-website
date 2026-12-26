@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Employee Login | MP Solutions</title>
+<link rel="icon" href="/mp-logo.png">
+<style>
+:root{--navy:#0B2147;--navy-soft:#16356B;--orange:#F58220;--orange-dark:#D96C10;--mist:#F3F5F9;--line:#DCE1EA;--ink:#1A2233;--slate:#5B667A}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--mist);color:var(--ink);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px;width:100%;max-width:380px;box-shadow:0 8px 30px rgba(11,33,71,.08)}
+.brand{display:flex;align-items:center;gap:10px;margin-bottom:18px}.brand img{width:44px;height:44px;border-radius:50%}
+.brand b{color:var(--navy);font-size:18px}.brand small{display:block;color:var(--slate);font-size:12px}
+h1{font-size:20px;margin:0 0 4px;color:var(--navy)}p.sub{margin:0 0 18px;color:var(--slate);font-size:14px}
+label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px}
+input{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;font-size:16px}
+input:focus{outline:2px solid var(--navy-soft);border-color:transparent}
+button{width:100%;margin-top:18px;padding:13px;border:0;border-radius:8px;background:var(--orange);color:#fff;font-size:16px;font-weight:700;cursor:pointer}
+button:hover{background:var(--orange-dark)}button:disabled{opacity:.6}
+.msg{margin-top:14px;font-size:14px;min-height:20px}.err{color:#B3261E}.ok{color:#1B7F3B}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+.link{background:none;color:var(--navy-soft);width:auto;margin:0;padding:0;font-size:13px;text-decoration:underline;font-weight:500}
+#dash{display:none}.pill{display:inline-block;background:var(--mist);border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:13px;margin:4px 0 14px}
+.foot{margin-top:18px;font-size:12px;color:var(--slate);text-align:center}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="brand"><img src="/mp-logo.png" alt="MP Solutions"><div><b>MP Solutions</b><small>Employee Portal</small></div></div>
+
+  <form id="login" autocomplete="on">
+    <h1>Employee Login</h1>
+    <p class="sub">Use the Employee ID and password given by MP Solutions.</p>
+    <label for="eid">Employee ID</label>
+    <input id="eid" name="username" autocomplete="username" required autocapitalize="none" spellcheck="false" placeholder="e.g. mp001">
+    <label for="pw">Password</label>
+    <input id="pw" name="password" type="password" autocomplete="current-password" required>
+    <button id="go" type="submit">Login</button>
+    <div class="row"><button type="button" class="link" id="forgot">Forgot password?</button></div>
+    <div id="msg" class="msg" role="status"></div>
+  </form>
+
+  <div id="dash">
+    <h1>Welcome</h1>
+    <div class="pill" id="who"></div>
+    <p class="sub">You are signed in to the MP Solutions employee portal. Tools and resources will appear here.</p>
+    <button id="out" type="button">Logout</button>
+  </div>
+  <div class="foot">Authorised employees only. Activity may be monitored.</div>
+</div>
+
+<script src="firebase-config.js"></script>
+<script type="module">
+const $=id=>document.getElementById(id), msg=$('msg');
+const DOMAIN='employees.mpsolutionsindia.com';
+const toEmail=v=>{v=v.trim().toLowerCase();return v.includes('@')?v:v+'@'+DOMAIN};
+const say=(t,c)=>{msg.textContent=t;msg.className='msg '+(c||'')};
+const cfg=window.MP_FIREBASE_CONFIG;
+if(!cfg){say('Login is not configured yet. Please contact the administrator.','err');$('go').disabled=true;}
+else{
+  const V='10.12.2', base=`https://www.gstatic.com/firebasejs/${V}/`;
+  const {initializeApp}=await import(base+'firebase-app.js');
+  const A=await import(base+'firebase-auth.js');
+  const auth=A.getAuth(initializeApp(cfg));
+  const show=u=>{ $('login').style.display=u?'none':'block'; $('dash').style.display=u?'block':'none';
+    if(u)$('who').textContent=(u.email||'').split('@')[0]; };
+  A.onAuthStateChanged(auth,show);
+  $('login').addEventListener('submit',async e=>{
+    e.preventDefault();$('go').disabled=true;say('Signing in…');
+    try{await A.signInWithEmailAndPassword(auth,toEmail($('eid').value),$('pw').value);say('');$('pw').value='';}
+    catch(err){say('Invalid Employee ID or password.','err');}
+    $('go').disabled=false;
+  });
+  $('out').onclick=()=>A.signOut(auth);
+  $('forgot').onclick=()=>say('Contact the administrator to reset your password.');
+}
+</script>
+</body>
+</html>
