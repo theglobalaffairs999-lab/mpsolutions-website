@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Field Survey | MP Solutions Employee Portal</title>
+<link rel="icon" href="/mp-logo.png">
+<style>
+:root{--navy:#0B2147;--navy-soft:#16356B;--orange:#F58220;--orange-dark:#D96C10;--mist:#F3F5F9;--line:#DCE1EA;--ink:#1A2233;--slate:#5B667A}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--mist);color:var(--ink)}
+header{background:var(--navy);color:#fff;padding:12px 16px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5}
+header img{width:34px;height:34px;border-radius:50%}header b{flex:1;font-size:15px}header button{background:none;border:1px solid #fff5;color:#fff;border-radius:6px;padding:6px 10px;font-size:13px}
+main{max-width:720px;margin:0 auto;padding:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:14px}
+h1{font-size:20px;color:var(--navy);margin:0 0 4px}h2{font-size:16px;color:var(--navy);margin:0 0 12px}
+.sub{color:var(--slate);font-size:14px;margin:0 0 6px}
+label{display:block;font-size:13px;font-weight:600;margin:12px 0 5px}
+input,select,textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;font-size:16px;font-family:inherit;background:#fff}
+textarea{min-height:80px;resize:vertical}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.asp{border:1px dashed var(--line);border-radius:10px;padding:12px;margin:10px 0;background:#FAFBFD}
+.asp h3{margin:0 0 4px;font-size:14px;color:var(--navy-soft);display:flex;justify-content:space-between;align-items:center}
+.asp h3 button{background:none;border:0;color:#B3261E;font-size:13px}
+.btn{width:100%;padding:13px;border:0;border-radius:8px;background:var(--orange);color:#fff;font-size:16px;font-weight:700;margin-top:8px}
+.btn.alt{background:#fff;color:var(--navy-soft);border:1px solid var(--navy-soft)}
+.msg{margin:10px 0;font-size:14px}.err{color:#B3261E}.ok{color:#1B7F3B}
+#gate{display:none;text-align:center;padding:40px 16px}
+.note{font-size:12px;color:var(--slate);margin-top:6px}
+</style>
+</head>
+<body>
+<header><img src="/mp-logo.png" alt=""><b>MP Solutions · Field Survey</b><button id="out">Logout</button></header>
+<main id="app" style="display:none">
+  <div class="card">
+    <h1>Delimitation &amp; Aspirants Survey</h1>
+    <p class="sub">Fill in what you personally observe or verify from reliable local sources. Write "Not known" if unsure. Do not guess or record rumours.</p>
+    <label>Surveyor (auto)</label><input id="who" readonly>
+    <label>Date of survey</label><input id="date" type="date">
+    <div class="grid">
+      <div><label>Mandal</label><input id="mandal" placeholder="e.g. Kalluru"></div>
+      <div><label>Village / Town</label><input id="village"></div>
+    </div>
+    <div class="grid">
+      <div><label>Assembly Constituency (AC)</label><input id="ac" value="Sathupalli"></div>
+      <div><label>Parliamentary Constituency (PC)</label><input id="pc" value="Khammam"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>1. Delimitation – local awareness &amp; views</h2>
+    <label>How aware are people locally of the delimitation process?</label>
+    <select id="aware"><option value="">Select</option><option>Not aware at all</option><option>Heard of it, little detail</option><option>Fairly aware</option><option>Very aware / actively discussing</option></select>
+    <label>Main concern people raise (select one)</label>
+    <select id="concern"><option value="">Select</option><option>Loss of seats for the state</option><option>Change in constituency boundaries</option><option>Reservation (SC/ST/women) changes</option><option>Mandals/villages moved to another constituency</option><option>No concern</option><option>Other</option></select>
+    <label>Expected effect on local AC/PC boundary or seat (if any)</label>
+    <textarea id="effect" placeholder="What changes do local leaders/officials expect?"></textarea>
+    <label>General public mood (1 = strongly against, 5 = strongly for)</label>
+    <select id="mood"><option value="">Select</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+    <label>Notes</label><textarea id="dnotes"></textarea>
+  </div>
+
+  <div class="card">
+    <h2>2. Assembly (AC) aspirants – party wise</h2>
+    <p class="sub">Add every serious aspirant you come across for the AC, all parties.</p>
+    <div id="acList"></div>
+    <button class="btn alt" type="button" id="addAC">+ Add AC aspirant</button>
+  </div>
+
+  <div class="card">
+    <h2>3. Parliament (PC) aspirants – party wise</h2>
+    <div id="pcList"></div>
+    <button class="btn alt" type="button" id="addPC">+ Add PC aspirant</button>
+  </div>
+
+  <div class="card">
+    <h2>4. Other observations</h2>
+    <textarea id="other" placeholder="Anything else useful: local issues, alliances, caste-neutral ground observations, etc."></textarea>
+    <p class="note">Record only publicly known facts about public figures. Do not record private or sensitive personal details.</p>
+    <div id="msg" class="msg" role="status"></div>
+    <button class="btn" id="submit" type="button">Submit survey</button>
+  </div>
+</main>
+
+<div id="gate"><p>Please login first.</p><a href="/employee/">Go to login</a></div>
+
+<script src="firebase-config.js"></script>
+<script type="module">
+const $=id=>document.getElementById(id);
+const cfg=window.MP_FIREBASE_CONFIG;
+const V='10.12.2',base=`https://www.gstatic.com/firebasejs/${V}/`;
+const {initializeApp}=await import(base+'firebase-app.js');
+const A=await import(base+'firebase-auth.js');
+const F=await import(base+'firebase-firestore.js');
+const app=initializeApp(cfg),auth=A.getAuth(app),db=F.getFirestore(app);
+const PARTIES=['BRS','INC (Congress)','BJP','CPI','CPI(M)','AIMIM','Other','Independent'];
+const STATUS=['Sitting MLA/MP','Former MLA/MP','Party in-charge','Ticket aspirant','Other'];
+const EDU=['Below 10th','10th','Intermediate','Graduate','Post-graduate','Professional (LLB/MBBS/B.Tech etc.)','Doctorate','Not known'];
+const opts=a=>'<option value="">Select</option>'+a.map(x=>`<option>${x}</option>`).join('');
+function addAsp(listId,label){
+  const n=$(listId).children.length+1, d=document.createElement('div');d.className='asp';
+  d.innerHTML=`<h3><span>${label} aspirant #${n}</span><button type="button">Remove</button></h3>
+  <div class="grid"><div><label>Name</label><input data-k="name"></div>
+  <div><label>Party</label><select data-k="party">${opts(PARTIES)}</select></div></div>
+  <div class="grid"><div><label>Current position / status</label><select data-k="status">${opts(STATUS)}</select></div>
+  <div><label>Age (approx.)</label><input data-k="age" type="number" min="18" max="100"></div></div>
+  <div class="grid"><div><label>Education</label><select data-k="education">${opts(EDU)}</select></div>
+  <div><label>Qualification details</label><input data-k="degree" placeholder="e.g. B.Com, LLB"></div></div>
+  <div class="grid"><div><label>Past posts held</label><input data-k="past" placeholder="e.g. ZPTC, MPP, Sarpanch"></div>
+  <div><label>Local strength (1-5)</label><select data-k="strength">${opts(['1','2','3','4','5'])}</select></div></div>
+  <label>Notes (public information only)</label><textarea data-k="notes"></textarea>`;
+  d.querySelector('h3 button').onclick=()=>d.remove();
+  $(listId).appendChild(d);
+}
+const collect=id=>[...$(id).children].map(d=>{const o={};d.querySelectorAll('[data-k]').forEach(e=>o[e.dataset.k]=e.value.trim());return o}).filter(o=>o.name);
+$('addAC').onclick=()=>addAsp('acList','AC');$('addPC').onclick=()=>addAsp('pcList','PC');
+addAsp('acList','AC');addAsp('pcList','PC');
+$('date').valueAsDate=new Date();
+$('out').onclick=()=>A.signOut(auth).then(()=>location.href='/employee/');
+A.onAuthStateChanged(auth,u=>{
+  if(!u){$('app').style.display='none';$('gate').style.display='block';return}
+  $('gate').style.display='none';$('app').style.display='block';$('who').value=(u.email||'').split('@')[0];
+});
+$('submit').onclick=async()=>{
+  const u=auth.currentUser;if(!u)return;
+  const msg=$('msg');
+  if(!$('mandal').value.trim()){msg.textContent='Please enter the Mandal.';msg.className='msg err';return}
+  const data={uid:u.uid,surveyor:(u.email||'').split('@')[0],createdAt:F.serverTimestamp(),date:$('date').value,
+    mandal:$('mandal').value.trim(),village:$('village').value.trim(),ac:$('ac').value.trim(),pc:$('pc').value.trim(),
+    delimitation:{aware:$('aware').value,concern:$('concern').value,effect:$('effect').value.trim(),mood:$('mood').value,notes:$('dnotes').value.trim()},
+    acAspirants:collect('acList'),pcAspirants:collect('pcList'),other:$('other').value.trim()};
+  $('submit').disabled=true;msg.textContent='Submitting…';msg.className='msg';
+  try{await F.addDoc(F.collection(db,'surveys'),data);msg.textContent='Submitted. Thank you!';msg.className='msg ok';setTimeout(()=>location.reload(),1800)}
+  catch(e){msg.textContent='Could not submit. Check internet and try again.';msg.className='msg err';$('submit').disabled=false}
+};
+</script>
+</body>
+</html>
